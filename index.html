@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Everroot • 0.5.3</title><style>*{box-sizing:border-box}body{margin:0;background:#182c29;color:#f5e5bc;font:16px monospace;text-align:center}canvas{width:min(100%,768px);image-rendering:pixelated;background:#71984e;display:block;margin:auto;touch-action:none}button,select{background:#354d40;color:#fff0ce;border:2px solid #b69a64;padding:10px;margin:3px;border-radius:5px;font:inherit;touch-action:manipulation}#hud{padding:8px}#log{min-height:40px;padding:8px}#panel{max-width:768px;margin:auto}h2{margin:8px}button:disabled{opacity:.45}body{background:radial-gradient(ellipse at top,#314c3d,#142622 75%);font-family:system-ui,sans-serif}h2{letter-spacing:.22em;color:#f0d59a;text-shadow:2px 3px #101e19}canvas{border:3px solid #b69a64;border-radius:8px;box-shadow:0 6px 24px #0007}#hud{background:#263e33;border:1px solid #8d8058;border-radius:8px;max-width:768px;margin:8px auto;font-size:13px}button,select{font-size:14px;background:linear-gradient(#50694b,#304637);box-shadow:0 2px #101f19}button:active{transform:translateY(2px)}#log{color:#e5d4a6;font-size:14px}#panel:not(:empty){background:#293e32;border:1px solid #b69a64;border-radius:10px;padding:12px;margin:10px auto} .controls{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}.pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(3,42px)}.pad button{margin:2px;padding:0;touch-action:none;user-select:none}.actions{display:flex;flex-direction:column;gap:3px} @media(min-width:800px){.controls{gap:40px}} body{background:radial-gradient(ellipse at top,#303b30,#111519 80%);color:#e6d5b6}button{background:linear-gradient(#654a36,#30251f);border-color:#9f8052;border-radius:2px}#hud{background:#1c2020;border:2px solid #8e754b;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}#hotbar{display:grid;grid-template-columns:repeat(10,1fr);max-width:640px;margin:8px auto 0;padding:3px;background:#201713;border:3px ridge #96734a;gap:2px}#hotbar button{min-width:0;aspect-ratio:1;margin:0;padding:2px;position:relative;background:linear-gradient(#493124,#251b18);border:2px solid #715337}#hotbar button.active{border:2px solid #f0cc78;background:#6e5031;box-shadow:inset 0 0 0 2px #251a12}#hotbar svg{width:75%;height:75%;display:block;margin:auto;image-rendering:pixelated}#hotbar small{position:absolute;left:3px;top:0;font-size:10px}#hotbar b{position:absolute;right:2px;bottom:1px;font-size:10px}#equipped{font-size:12px;color:#d8b577}.meter{display:inline-flex;align-items:center;gap:4px;font-size:11px}.track{width:86px;height:13px;background:#171319;border:2px ridge #a7a5a1;display:inline-block;text-align:left}.fill{height:100%;display:block;background:linear-gradient(#fa7b61,#a01527)}.energy{background:linear-gradient(#b4d86c,#416f33)}.orb{width:32px;height:32px;border:3px ridge #a7a5a1;border-radius:50%;display:grid;place-items:center;color:white;font-size:9px;text-shadow:1px 1px #000}#panel:not(:empty){background:#252321;border-color:#9b784c}canvas{border-color:#8b7149;border-radius:2px} @media(pointer:fine){.pad{display:none}} body{background:radial-gradient(ellipse at top,#2e3633,#15191e 55%,#101216);color:#e9dfc9}
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Everroot • 0.5.4</title><style>*{box-sizing:border-box}body{margin:0;background:#182c29;color:#f5e5bc;font:16px monospace;text-align:center}canvas{width:min(100%,768px);image-rendering:pixelated;background:#71984e;display:block;margin:auto;touch-action:none}button,select{background:#354d40;color:#fff0ce;border:2px solid #b69a64;padding:10px;margin:3px;border-radius:5px;font:inherit;touch-action:manipulation}#hud{padding:8px}#log{min-height:40px;padding:8px}#panel{max-width:768px;margin:auto}h2{margin:8px}button:disabled{opacity:.45}body{background:radial-gradient(ellipse at top,#314c3d,#142622 75%);font-family:system-ui,sans-serif}h2{letter-spacing:.22em;color:#f0d59a;text-shadow:2px 3px #101e19}canvas{border:3px solid #b69a64;border-radius:8px;box-shadow:0 6px 24px #0007}#hud{background:#263e33;border:1px solid #8d8058;border-radius:8px;max-width:768px;margin:8px auto;font-size:13px}button,select{font-size:14px;background:linear-gradient(#50694b,#304637);box-shadow:0 2px #101f19}button:active{transform:translateY(2px)}#log{color:#e5d4a6;font-size:14px}#panel:not(:empty){background:#293e32;border:1px solid #b69a64;border-radius:10px;padding:12px;margin:10px auto} .controls{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}.pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(3,42px)}.pad button{margin:2px;padding:0;touch-action:none;user-select:none}.actions{display:flex;flex-direction:column;gap:3px} @media(min-width:800px){.controls{gap:40px}} body{background:radial-gradient(ellipse at top,#303b30,#111519 80%);color:#e6d5b6}button{background:linear-gradient(#654a36,#30251f);border-color:#9f8052;border-radius:2px}#hud{background:#1c2020;border:2px solid #8e754b;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}#hotbar{display:grid;grid-template-columns:repeat(10,1fr);max-width:640px;margin:8px auto 0;padding:3px;background:#201713;border:3px ridge #96734a;gap:2px}#hotbar button{min-width:0;aspect-ratio:1;margin:0;padding:2px;position:relative;background:linear-gradient(#493124,#251b18);border:2px solid #715337}#hotbar button.active{border:2px solid #f0cc78;background:#6e5031;box-shadow:inset 0 0 0 2px #251a12}#hotbar svg{width:75%;height:75%;display:block;margin:auto;image-rendering:pixelated}#hotbar small{position:absolute;left:3px;top:0;font-size:10px}#hotbar b{position:absolute;right:2px;bottom:1px;font-size:10px}#equipped{font-size:12px;color:#d8b577}.meter{display:inline-flex;align-items:center;gap:4px;font-size:11px}.track{width:86px;height:13px;background:#171319;border:2px ridge #a7a5a1;display:inline-block;text-align:left}.fill{height:100%;display:block;background:linear-gradient(#fa7b61,#a01527)}.energy{background:linear-gradient(#b4d86c,#416f33)}.orb{width:32px;height:32px;border:3px ridge #a7a5a1;border-radius:50%;display:grid;place-items:center;color:white;font-size:9px;text-shadow:1px 1px #000}#panel:not(:empty){background:#252321;border-color:#9b784c}canvas{border-color:#8b7149;border-radius:2px} @media(pointer:fine){.pad{display:none}} body{background:radial-gradient(ellipse at top,#2e3633,#15191e 55%,#101216);color:#e9dfc9}
 h2{font-family:Georgia,serif;font-size:clamp(24px,4vw,36px);font-weight:normal;color:#e0c790;letter-spacing:.24em;text-shadow:0 2px #151216}
 .game-frame{position:relative;max-width:768px;margin:auto;isolation:isolate}
 .game-frame:before{content:"";position:absolute;z-index:1;pointer-events:none;inset:3px;opacity:.32;background:radial-gradient(ellipse 61% 10% at 20% 42%,#b5c4bd4d,transparent),radial-gradient(ellipse 65% 8% at 78% 68%,#bec6d03d,transparent);animation:mist 18s ease-in-out infinite alternate}
@@ -51,7 +51,7 @@ function rollQuality() {
 const farmCols=32,farmRows=18;
 const inFarm=()=>(s.area||'farm')==='farm';
 function camera(){
-  if(!inFarm()&&s.area!=='enchanted'&&s.area!=='beach')return {x:0,y:0};const [cols,rows]=dimensions(localArea());
+  if(!inFarm()&&!wideMaps[s.area])return {x:0,y:0};const [cols,rows]=dimensions(localArea());
   return {x:Math.round(Math.max(0,Math.min(cols*32-480,visual.x*32+16-240))),
     y:Math.round(Math.max(0,Math.min(rows*32-288,visual.y*32+16-144)))};
 }
@@ -110,7 +110,7 @@ function obstacleAt(x, y) {
   if(wallHit(area,x,y)||(theme[area]&&districtHit(area,x,y)))return {type:'wall'};
   if(theme[area])return null;
   if(s.area==='riverside')return riversideObstacle(x,y);
-  if(s.area==='village')return villageObstacle(x,y);
+  if(s.area==='village')return districtHit('village',x,y)?{type:'wall'}:villageObstacle(x,y);
   if(s.area==='cabin')return roomObstacle(x,y);
   const left = x * 32 + 10, right = left + 12;
   const top = y * 32 + 24, bottom = top + 6;
@@ -374,38 +374,38 @@ function drawRiverside(){
 
 
 let swingUntil=0;
-const areaNames={cabin:"Cabana",fishshop:'Peixaria da Maré',fishhome:'Casa de Aldo e Nara',farm:'Fazenda',village:'Praça do poço',riverside:'Beira-Rio',civic:'Largo da Prefeitura',beach:'Praia das Conchas',mountain:'Serra da Vigília',enchanted:'Bosque do Espelho',cursed:'Mata do Véu',dungeon:'Cripta das Estações',mine:'Mina da Serra',guild:'Guilda da Vigília',hall:'Prefeitura'};
+const areaNames={cabin:"Cabana",fishshop:'Peixaria da Maré',fishhome:'Casa de Aldo e Nara',farm:'Fazenda',village:'Praça do poço',riverside:'Beira-Rio',civic:'Largo da Prefeitura',beach:'Praia das Conchas',mountain:'Serra da Vigília',enchanted:'Bosque do Espelho',cursed:'Mata do Véu',dungeon:'Cripta das Estações',cave:'Gruta do Véu',mine:'Mina da Serra',guild:'Guilda da Vigília',hall:'Prefeitura'};
 const roads={};
 function link(a,side,n,b,other,m){
   (roads[a]||(roads[a]=[])).push({side,n,to:b,other,m});
   (roads[b]||(roads[b]=[])).push({side:other,n:m,to:a,other:side,m:n});
 }
-link('farm','S',3,'village','N',7);link('farm','W',2,'cursed','E',4);
+link('farm','S',3,'village','N',7);link('farm','W',2,'cursed','E',11);
 link('farm','N',11,'mountain','S',7);link('farm','E',8,'enchanted','W',4);
-link('village','E',4,'riverside','W',4);link('village','W',4,'civic','E',4);
+link('village','E',4,'riverside','W',4);
 link('village','S',9,'beach','N',7);
 const locals=[
  ['Aldo','pescador','fishshop',167,120,'#587486','Eu pesco de madrugada. Minha esposa Nara cuida das encomendas, e nós abrimos a loja juntos.'],
  ['Nara','marisqueira','fishshop',277,120,'#917978','Eu recolho os mariscos. Aldo, meu marido, trouxe o peixe de hoje. Moramos no andar de cima.'],
- ['Bento','ferreiro','mountain',89,117,'#9d6750','A pedra escura da serra guarda calor até a madrugada.'],
- ['Iara','carpinteira','mountain',253,117,'#a88852','Reconheço madeira boa pelo som que ela faz na bancada.'],
+ ['Bento','ferreiro','mountain',124,473,'#9d6750','A pedra escura da serra guarda calor até a madrugada.'],
+ ['Iara','carpinteira','mountain',398,464,'#a88852','Reconheço madeira boa pelo som que ela faz na bancada.'],
  ['Gael','chefe da guilda','guild',228,106,'#715779','Na primeira descida, eu mesmo levo seu equipamento.'],
  ['Lina','guardiã do lago','enchanted',740,160,'#739679','Moro naquela cabana. Quando a água sossega, a mata parece dobrar de tamanho.'],
  ['Cora','prefeita','hall',228,108,'#a9717c','As portas desta casa estão abertas a todo o vale.'],
- ['Mila','arquivista','civic',153,133,'#7e7196','No arquivo há desenhos da sua fazenda anteriores à primeira casa.'],
- ['Tomé','oleiro','civic',309,139,'#a37958','A argila que uso vem da margem do rio, depois da ponte.']
+ ['Mila','arquivista','village',641,132,'#7e7196','No arquivo há desenhos da sua fazenda anteriores à primeira casa.'],
+ ['Tomé','oleiro','village',779,273,'#a37958','A argila que uso vem da margem do rio, depois da ponte.']
 ];
 const buildings={
  beach:[[479,275,106,65,'Peixaria da Maré','#526975','fishshop']],
- mountain:[[45,58,84,51,'Forja de Bento','#655863'],[214,61,78,50,'Oficina de Iara','#8e7253'],[346,166,84,48,'Guilda da Vigília','#665575','guild']],
+ mountain:[[70,393,110,62,'Forja de Bento','#655863'],[359,391,102,62,'Oficina de Iara','#8e7253'],[557,180,115,67,'Guilda da Vigília','#665575','guild']],
  enchanted:[[719,104,78,46,'Casa de Lina','#58716a']],
- civic:[[176,49,118,61,'Prefeitura','#695879','hall'],[49,157,69,45,'Arquivo municipal','#6a6974'],[339,162,77,46,'Olaria de Tomé','#8c6556']]
+ village:[[500,53,119,67,'Prefeitura','#695879','hall'],[636,60,94,63,'Casa e arquivo de Mila','#666d82'],[740,222,109,63,'Casa e olaria de Tomé','#946452'],[97,233,101,59,'Mercado da praça','#9b7756']]
 };
-const interiors=['fishshop','fishhome','hall','guild','dungeon','mine'];
+const interiors=['fishshop','fishhome','hall','guild','dungeon','mine','cave'];
 const theme={fishshop:['#846f57','#ada087'],fishhome:['#766451','#a08767'],
  civic:['#526449','#a5967f'],beach:['#c3af83','#d5bf94'],mountain:['#716f69','#a49680'],
  enchanted:['#385d54','#808371'],cursed:['#373c44','#716758'],
- dungeon:['#3e3c49','#68616c'],mine:['#48454a','#75695e'],guild:['#51443c','#806b52'],hall:['#685d51','#9c8973']
+ cave:['#36444a','#596d72'],dungeon:['#3e3c49','#68616c'],mine:['#48454a','#75695e'],guild:['#51443c','#806b52'],hall:['#685d51','#9c8973']
 };
 const groves={cursed:[[55,50],[112,61],[145,43],[270,53],[345,72],[64,193],[140,211],[297,190],[383,214]],
  enchanted:[[61,45],[105,77],[163,44],[284,50],[420,52],[75,212],[149,220],[302,214],[396,215]]};
@@ -413,8 +413,24 @@ for(let y=48;y<535;y+=69)for(let x=70;x<905;x+=73){
   const tx=x+((x+y)%23),ty=y+((x*3+y)%31);
   if((tx<275||tx>665||ty<131||ty>400)&&!(tx>673&&ty<210)&&!(ty>109&&ty<168)&&!(tx<170&&ty<230))groves.enchanted.push([tx,ty]);
 }
+for(let y=63;y<800;y+=67){
+  for(let x=34;x<1190;x+=72){
+    const tx=x+(x+y)%25,ty=y+(x*3+y)%29;
+    const lane=Math.abs(ty-352)<50||Math.abs(tx-364)<65||Math.abs(ty-643)<47;
+    if(!lane)groves.cursed.push([tx,ty]);
+  }
+}
+const mineMouth=[596,100,56,37],caveMouth=[341,151,54,37];
+const regionalWalls={
+  mountain:[[34,35,723,99],[36,300,171,44],[259,300,256,44],[571,300,187,44]],
+  cursed:[[290,106,151,74],[92,491,146,39],[474,491,316,39],[850,491,342,39]],
+  mine:[[40,37,806,89],[38,294,244,59],[345,294,350,59],[749,294,96,59]],
+  dungeon:[[39,38,745,87],[39,272,200,53],[298,272,293,53],[650,272,134,53]],
+  cave:[[41,40,654,93],[61,275,210,86],[394,237,252,99],[419,335,206,54]]
+};
 const localArea=()=>s.area||'farm';
-function dimensions(a){return a==='farm'?[farmCols,farmRows]:a==='beach'?[24,16]:a==='enchanted'?[30,18]:[15,9]}
+const wideMaps={beach:[24,16],enchanted:[30,18],village:[28,15],mountain:[25,20],cursed:[40,26],mine:[28,18],dungeon:[26,18],cave:[23,16]};
+function dimensions(a){return a==='farm'?[farmCols,farmRows]:wideMaps[a]||[15,9]}
 function opening(a,x,y){
   const [w,h]=dimensions(a);
   return (roads[a]||[]).some(g=>g.side==='N'?y===0&&Math.abs(x-g.n)<=1:g.side==='S'?y===h-1&&Math.abs(x-g.n)<=1:g.side==='W'?x===0&&Math.abs(y-g.n)<=1:x===w-1&&Math.abs(y-g.n)<=1);
@@ -471,6 +487,21 @@ function wallHit(a,x,y){
   const l=x*32+10,t=y*32+24;
   return boundaries(a).some(b=>l<b.x+b.w&&l+12>b.x&&t<b.y+b.h&&t+6>b.y);
 }
+function cliffFace(x,y,w,h,stone=true){
+  const face=stone?'#55575e':'#624b43', cap=stone?'#777981':'#697950';
+  rect(x,y,w,h,face);
+  rect(x,y,w,Math.min(9,h),cap);
+  rect(x,y+h-2,w,2,stone?'#3a3d45':'#463a35');
+  for(let px=0;px<w;px+=9){
+    const notch=(Math.floor((x+px)*3+y)%7);
+    rect(x+px,y+2,Math.min(6,w-px),2,stone?'#96948f':'#8b9860');
+    for(let py=12;py<h-3;py+=13){
+      const width=Math.min(5,w-px);
+      rect(x+px,y+py+notch%3,width,2,stone?'#676a70':'#7c604b');
+      rect(x+px,y+py+3,width,1,stone?'#444851':'#534039');
+    }
+  }
+}
 function paintWalls(behind=false){
   const a=localArea();if(a==='cabin')return;
   const cam=camera();g.save();if(!behind)g.translate(-cam.x,-cam.y);
@@ -478,24 +509,21 @@ function paintWalls(behind=false){
     const {x,y,w,h,side,post}=b;
     if((side==='N')!==behind)continue;
     if(x<cam.x-12||x>cam.x+480||y<cam.y-12||y>cam.y+303)continue;
-    // The north wall is below approaching feet on screen. Keep its face inside its footprint.
-    const vertical=side==='W'||side==='E',rock=interiors.includes(a)||a==='mountain';
-    if(vertical){
-      rect(x+2,y,4,h,rock?'#5d6062':'#5d503c');rect(x+2,y,1,h,rock?'#929187':'#ae9165');
-      if(post){rect(x,y-5,7,9,rock?'#707171':'#736249');rect(x,y-6,7,2,rock?'#95958a':'#b49a6e');}
-    }else{
-      const raised=side==='N'?0:5;
-      rect(x,y-raised,w,h+raised,rock?'#5d5c61':'#514c3a');
-      rect(x,y-raised,w,2,rock?'#98988c':'#a29069');
-      if(post){rect(x+2,y-raised-4,4,h+raised+4,rock?'#777879':'#766448');rect(x+2,y-raised-4,4,2,'#b0a382');}
-    }
+    const vertical=side==='W'||side==='E';
+    const stone=interiors.includes(a)||a==='mountain'||a==='cursed';
+    const left=side==='W'?x-19:x;
+    const width=side==='W'?w+19:side==='E'?w+19:w;
+    const top=side==='N'?y-23:y;
+    const height=side==='N'?h+23:side==='S'?h+6:h;
+    cliffFace(left,top,width,height,stone);
+    if(vertical)rect(side==='W'?x+w-2:x,y,2,h,stone?'#9b9893':'#92a46b');
   }g.restore();
 }
 function lakeShape(px,py){return ((px-480)/166)**2+((py-287)/92)**2<1}
 function districtHit(a,x,y){
   const l=x*32+10,t=y*32+24;
   const hit=([ox,oy,w,h])=>l<ox+w&&l+12>ox&&t<oy+h&&t+6>oy;
-  if((buildings[a]||[]).some(hit)||(groves[a]||[]).some(([tx,ty])=>hit([tx+10,ty+17,12,13])))return true;
+  if((regionalWalls[a]||[]).some(hit)||(buildings[a]||[]).some(hit)||(groves[a]||[]).some(([tx,ty])=>hit([tx+10,ty+17,12,13])))return true;
   if(a==='enchanted'&&lakeShape(Math.max(l,Math.min(480,l+12)),Math.max(t,Math.min(287,t+6))))return true;
   return a==='beach'&&[[l,t],[l+12,t],[l,t+6],[l+12,t+6]].some(([x,y])=>beachWater(x,y));
 }
@@ -549,21 +577,87 @@ function buySeafood(shell){
   s.gold-=price;s[key]=(s[key]||0)+1;save(false);fishMenu();hud(Math.floor((s.day-1)/seasonDays)%4);msg('Compra guardada no inventário.');
 }
 
+function paintRegionalTerrain(a){
+  const trail='#a6987f';
+  if(a==='mountain'){
+    rect(207,128,52,512,trail);
+    rect(230,260,394,38,trail);
+    rect(596,124,56,146,trail);
+    rect(518,250,53,87,trail);
+    rect(106,458,341,30,trail);
+  }else if(a==='cursed'){
+    rect(356,334,924,42,'#615d58');rect(341,179,48,484,'#615d58');
+    rect(119,633,805,35,'#615d58');
+    for(let i=0;i<74;i++){
+      const x=90+i*67%1100,y=206+i*93%570;
+      rect(x,y,4,2,i%3?'#657371':'#87978d');
+    }
+    for(let i=0;i<6;i++)rect(781+i*17,599-i%2*9,13,18,'#565864');
+  }else if(wideMaps[a]&&interiors.includes(a)){
+    const [cols,rows]=dimensions(a);
+    for(let i=0;i<76;i++){
+      const x=45+i*173%(cols*32-90),y=126+i*91%(rows*32-159);
+      rect(x,y,7+i%4,2,'#ffffff19');
+      if(i%6===0){
+        if(a==='mine'){
+          rect(x,y-5,4,9,'#ba8659');rect(x+6,y-8,4,11,'#899ba1');
+        }else if(a==='cave'){
+          rect(x,y-7,4,9,'#74babe');rect(x+4,y-3,3,5,'#a4d7cc');
+        }else rect(x,y-4,10,5,'#8b807f');
+      }
+    }
+    if(a==='cave'){
+      rect(409,325,226,75,'#334d58');rect(419,335,206,54,'#486f79');
+      for(let i=0;i<12;i++)rect(430+i*16,342+(i*17+Math.floor(step/12))%35,9,1,'#78a6aa');
+    }else if(a==='mine'){
+      for(const offset of [0,16]){
+        rect(286+offset,229,3,190,'#8d7f74');
+        for(let y=235;y<416;y+=12)rect(282,y,24,2,'#6c574d');
+      }
+    }else{
+      for(let x=314;x<590;x+=22)rect(x,220,19,14,'#6b6570');
+      rect(418,178,64,27,'#83808b');rect(443,182,13,13,'#a49dbc');
+    }
+  }
+  for(const wall of regionalWalls[a]||[]){
+    if(a==='cave'&&wall[1]===335)continue;
+    cliffFace(...wall);
+  }
+  if(a==='mountain'){
+    for(const [x,w] of [[207,52],[515,56]]){
+      rect(x,300,w,44,'#80766c');
+      for(let y=302;y<344;y+=7){
+        rect(x+2,y,w-4,2,'#b3a48f');
+        rect(x+2,y+2,w-4,2,'#665d58');
+      }
+    }
+  }
+  const portal=a==='mountain'?mineMouth:a==='cursed'?caveMouth:null;
+  if(portal){
+    const [x,y,w,h]=portal;
+    rect(x+4,y+6,w-8,h-5,'#3e4149');
+    rect(x+10,y,w-20,12,'#3e4149');
+    rect(x+9,y+10,w-18,h-10,'#20242d');
+    rect(x+15,y+5,w-30,h-5,'#20242d');
+    for(let i=0;i<3;i++)rect(x+9+i*2,y+h-i*4,w-18-i*4,2,'#81786f');
+    rect(x+1,y+16,5,8,'#c59459');rect(x+w-6,y+16,5,8,'#c59459');
+  }
+}
 function drawDistrict(a){
   const [ground,path]=theme[a],[cols,rows]=dimensions(a),cam=camera();g.save();g.translate(-cam.x,-cam.y);rect(0,0,cols*32,rows*32,ground);
   for(let i=0;i<420;i++)rect(i*79%(cols*32-5),(i*61+Math.floor(i/13)*11)%(rows*32-3),3,1,'#ffffff13');
   for(const q of roads[a]||[]){
-    if(q.side==='E'||q.side==='W')rect(q.side==='E'?224:0,q.n*32,256,32,path);
+    if(q.side==='E'||q.side==='W')rect(q.side==='E'?cols*32-256:0,q.n*32,256,32,path);
     else rect(q.n*32,q.side==='N'?0:135,32,156,path);
   }
   if(a==='beach')drawCoast();
   if(a==='enchanted')for(let y=195;y<379;y+=2){const w=Math.sqrt(Math.max(0,1-((y-287)/92)**2))*166;rect(480-w,y,2*w,2,'#487d82');rect(480-w,y,3,2,'#91aaa1');if(y%8===5)rect(480-w*.5,y,w*.36,1,'#7babb0')}
-  if(a==='mountain')stairs(165,69);
+  paintRegionalTerrain(a);
   if(interiors.includes(a)){
     rect(46,39,388,36,a==='mine'?'#3c3836':'#504954');rect(48,75,384,4,'#847667');
     if(a==='fishshop'||a==='fishhome')drawFishRoom(a);
     else if(a==='guild'||a==='hall'){rect(192,89,96,14,'#876b50');rect(196,102,8,9,'#59493d');rect(274,102,8,9,'#59493d');}
-    else for(const x of [67,130,308,367]){rect(x,84,18,41,'#606168');rect(x-4,119,26,8,'#77746f');rect(x+3,82,7,8,'#91a5aa')}
+    else if(!wideMaps[a])for(const x of [67,130,308,367]){rect(x,84,18,41,'#606168');rect(x-4,119,26,8,'#77746f');rect(x+3,82,7,8,'#91a5aa')}
     stairs(224,210);
   }
   paintWalls(true);
@@ -571,7 +665,7 @@ function drawDistrict(a){
   for(const b of buildings[a]||[])layers.push([b[1]+b[3],()=>drawBuilding(b)]);
   for(const [x,y] of groves[a]||[])layers.push([y+30,()=>tree(x,y)]);
   for(const p of locals)if(p[2]===a)layers.push([p[4]+23,()=>drawLocal(p,p[3],p[4])]);
-  if(s.introSword && (a==='mine'||a==='dungeon'))layers.push([201,()=>drawLocal(locals[4],254,178)]);
+  if(s.introSword && (a==='mine'||a==='dungeon'||a==='cave'))layers.push([201,()=>drawLocal(locals[4],254,178)]);
   layers.push([s.y*32+30,()=>hero(visual.x*32,visual.y*32,walking?Math.sin(walkPhase)*2:0)]);
   layers.sort((a,b)=>a[0]-b[0]).forEach(v=>v[1]());
   if(performance.now()<swingUntil){g.save();g.translate(s.x*32+16,s.y*32+19);g.rotate(Math.atan2(dir[1],dir[0])+(240-swingUntil+performance.now())/180-.65);rect(6,-1,16,3,'#c2a386');rect(7,-4,2,8,'#a98855');g.restore();}
@@ -590,13 +684,15 @@ function districtAction(a){
     if(a==='fishshop')relocate('beach',16.1,10.15,[0,1]);
     if(a==='fishhome')relocate('fishshop',10.3,2.3,[0,1]);
     if(a==='dungeon')relocate('farm',25.6,3.65,[0,1]);
-    if(a==='mine')relocate('mountain',5,2.45,[0,1]);
-    if(a==='guild')relocate('mountain',11.65,6.4,[0,1]);
-    if(a==='hall')relocate('civic',6.95,3.35,[0,1]);return;
+    if(a==='mine')relocate('mountain',19,3.45,[0,1]);
+    if(a==='cave')relocate('cursed',11,5.45,[0,1]);
+    if(a==='guild')relocate('mountain',18.7,7.45,[0,1]);
+    if(a==='hall')relocate('village',17,3.55,[0,1]);return;
   }
   if(a==='fishshop'&&nearObject([327,60,38,28],28))return relocate('fishhome',7,5.4,[0,-1]);
   if(a==='fishshop'&&nearObject([185,149,90,12],23))return fishMenu();
-  if(a==='mountain'&&nearObject([165,69,32,23],26))return delve('mine');
+  if(a==='mountain'&&nearObject(mineMouth,26))return delve('mine');
+  if(a==='cursed'&&nearObject(caveMouth,26))return delve('cave');
   for(const p of locals)if(p[2]===a && nearObject([p[3],p[4]+10,22,14],26))return openTimeModal(p[0]+' · '+p[1]+' — “'+p[6]+'”','Encerrar conversa');
   for(const b of buildings[a]||[])if(nearObject(b,28)){
     if(b[6])return relocate(b[6],7,5.4,[0,-1]);
@@ -626,12 +722,17 @@ function villageAction(){
   if(p.area==='village' && nearPierre(p))talkToPierre(p);
   else if(nearObject(cottage,24))msg(p.mode==='home'?'Casa de Pierre · Ele está no quintal.':p.mode==='walk'?'Casa de Pierre · Ele está a caminho.':'Casa de Pierre · Ele está na fazenda.');
   else if(nearObject(well,24))msg('O balde repousa no fundo do poço.');
+  else if(buildings.village.some(b=>nearObject(b,28)))districtAction('village');
   else msg('Ao norte fica a fazenda. A leste, a trilha segue para o moinho de Beira-Rio.');
 }
 
 function drawVillage(){
-  rect(0,0,480,288,'#415744');
-  for(let i=0;i<540;i++)rect((i*83)%479,(i*67+Math.floor(i/13)*17)%287,2,2,i%3?'#5b7052':'#455c49');
+  const cam=camera();g.save();g.translate(-cam.x,-cam.y);
+  rect(0,0,896,480,'#415744');
+  rect(448,128,448,26,'#8c806d');rect(288,135,32,345,'#8c806d');
+  rect(542,110,31,47,'#8c806d');rect(661,112,32,50,'#8c806d');rect(784,135,29,205,'#8c806d');
+  rect(150,299,169,24,'#8c806d');
+  for(let i=0;i<540;i++)rect((i*83)%895,(i*67+Math.floor(i/13)*17)%479,2,2,i%3?'#5b7052':'#455c49');
   rect(222,0,36,144,'#8c806d');rect(288,135,32,153,'#8c806d');rect(0,128,480,20,'#8c806d');rect(98,121,382,26,'#8c806d');
   rect(98,112,25,24,'#8c806d');rect(206,131,94,60,'#928772');
   for(let y=134;y<189;y+=9)for(let x=208+(y%2)*5;x<294;x+=13)rect(x,y,10,6,'#aba18a');
@@ -650,9 +751,12 @@ function drawVillage(){
   });
   layer(170,()=>{rect(237,154,26,16,'#726f69');rect(240,151,20,8,'#343d40');rect(237,139,3,18,'#66513c');rect(260,139,3,18,'#66513c');rect(233,136,34,6,'#655050');rect(248,142,2,11,'#b8a78b')});
   layer(156,()=>{rect(320,144,47,5,'#84634b');rect(320,151,47,4,'#a18260');rect(323,155,4,4,'#493c33');rect(360,155,4,4,'#493c33')});
+  for(const b of buildings.village)layer(b[1]+b[3],()=>drawBuilding(b));
+  for(const p of locals)if(p[2]==='village')layer(p[4]+23,()=>drawLocal(p,p[3],p[4]));
   const p=pierrePose();if(p.area==='village')layer(p.y+30,()=>paintPierre(p));
   layer(visual.y*32+30,()=>hero(visual.x*32,visual.y*32,walking?Math.sin(walkPhase)*2:0));
   layers.sort((a,b)=>a[0]-b[0]).forEach(entry=>entry[1]());
+  g.restore();
   if(step%8===1||!$('hud').innerHTML)hud(Math.floor((s.day-1)/seasonDays)%4);
 }
 
@@ -825,13 +929,14 @@ c.addEventListener('click',e=>{
     const a=localArea(),targets=[...(buildings[a]||[]),...locals.filter(p=>p[2]===a).map(p=>[p[3],p[4]-4,22,30])];
     if(interiors.includes(a))targets.push([224,210,32,23]);
     if(a==='fishshop')targets.push([327,60,38,28],[185,149,90,12]);
-    if(a==='mountain')targets.push([165,69,32,23]);
+    if(a==='mountain')targets.push(mineMouth);
+    if(a==='cursed')targets.push(caveMouth);
     if(targets.some(r=>hit(r)&&nearObject(r,32)))districtAction(a);return;
   }
   if(inFarm() && hit([776,42,134,100]) && ruinStones.some(stone=>nearObject(stone,29)))return inspectRuin();
   if(s.area==='riverside'){if(hit(millBase)||flowerBeds.some(hit))riverAction();return;}
   const p=pierrePose();if((s.area||'farm')===p.area && hit([p.x,p.y,32,32]) && nearPierre(p)){talkToPierre(p);return;}
-  if(s.area==='village')return;
+  if(s.area==='village'){if(buildings.village.some(b=>hit(b)&&nearObject(b,28)))villageAction();return;}
   if(s.area==='cabin'){
     const r=roomLayout();if(hit(r.bed))return sleepDay();if(hit(r.exit))return changeRoom(false);
   }else if(hit(farmDoor)){
@@ -891,7 +996,7 @@ function finishDay(rested,nextClock){
   draw();hud(Math.floor((s.day-1)/seasonDays)%4);save(false);menu(false);
   msg(worked?'Novo dia. Pierre recebeu '+dailyWage+' de ouro.':scheduled?'Ouro insuficiente para a diária. O agricultor pausou o serviço nesta noite.':'Um novo dia começa.');
   if(!rested)msg('O dia terminou às 02:00. '+$('log').textContent);
-}function save(notice=true){if(!inWorld)return;s.selected=selected;s.direction=dir;try{localStorage.setItem(slotKey(slot),JSON.stringify(s));if(notice)msg('Progresso salvo neste navegador.')}catch(e){msg('Não foi possível salvar neste navegador.')}}function buy(){if(s.gold>=10){s.gold-=10;s.seeds+=5;renderBar();save(false);draw();menu(false)}else msg('Ouro insuficiente.')}function upgrade(){let cost=s.house*100;if(s.house<5&&s.gold>=cost){s.gold-=cost;s.house++;restoreFooting();save(false);draw();menu(false)}else msg('Melhoria indisponível.')}function hire(){if(!s.worker&&s.gold>=40){s.gold-=40;s.hireDay=s.day;s.hireMinute=s.clock;s.firstWorkDay=s.day+(s.clock>=shiftEnd?1:0);s.farmhandGold+=40;s.worker=true;save(false);hud(Math.floor((s.day-1)/seasonDays)%4);draw();menu(false);msg('Pierre contratado! Turno na fazenda das 07h às 18h.')}else msg('Contratação indisponível.')}function skill(n,req){if(s.points>0&&!s.skills.includes(n)&&(!req||s.skills.includes(req))){s.points--;s.skills.push(n);save(false);menu(false);draw()}}function menu(toggle=true){let p=$('panel');if(toggle&&p.innerHTML.includes('Árvore de cultivo')){p.innerHTML='';return}if(!toggle && !p.innerHTML.includes('Árvore de cultivo')){if(p.innerHTML.includes('<h3>Inventário</h3>')) inventory();return}p.innerHTML=`<h3>${['','Cabana','Casa rural','Mansão','Fortaleza','Castelo'][s.house]} • ${s.points} ponto(s)</h3><button onclick="buy()">5 sementes / 10 ouro</button><button onclick="upgrade()" ${s.house===5?'disabled':''}>Melhorar casa / ${s.house*100}</button><button onclick="hire()" ${s.worker?'disabled':''}>${s.worker?'Pierre · Agricultor contratado':'Contratar Pierre (agricultor) · 40 ouro + '+dailyWage+' por noite'}</button><p>Árvore de cultivo</p><button onclick="skill('Cultivador','')" ${s.skills.includes('Cultivador')||!s.points?'disabled':''}>Cultivador ${s.skills.includes('Cultivador')?'✓':''}</button> → <button onclick="skill('Colheita fértil','Cultivador')" ${!s.skills.includes('Cultivador')||s.skills.includes('Colheita fértil')||!s.points?'disabled':''}>Colheita fértil (+11 ouro)</button><p>Versão 0.5.3 • ${s.worker ? 'Pierre · Agricultor · 07h–18h · diária de '+dailyWage+' ouro · ouro acumulado: '+s.farmhandGold : 'A diária do agricultor é paga ao dormir.'}</p>${closePanel}`}document.querySelectorAll('[data-d]').forEach(b=>{const release=e=>{if(touchHeld.delete(e.pointerId)) faceRemaining()};b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);const d=b.dataset.d.split(',').map(Number);movementInput(d,e.pointerId)});for(const event of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(event,release)});
+}function save(notice=true){if(!inWorld)return;s.selected=selected;s.direction=dir;try{localStorage.setItem(slotKey(slot),JSON.stringify(s));if(notice)msg('Progresso salvo neste navegador.')}catch(e){msg('Não foi possível salvar neste navegador.')}}function buy(){if(s.gold>=10){s.gold-=10;s.seeds+=5;renderBar();save(false);draw();menu(false)}else msg('Ouro insuficiente.')}function upgrade(){let cost=s.house*100;if(s.house<5&&s.gold>=cost){s.gold-=cost;s.house++;restoreFooting();save(false);draw();menu(false)}else msg('Melhoria indisponível.')}function hire(){if(!s.worker&&s.gold>=40){s.gold-=40;s.hireDay=s.day;s.hireMinute=s.clock;s.firstWorkDay=s.day+(s.clock>=shiftEnd?1:0);s.farmhandGold+=40;s.worker=true;save(false);hud(Math.floor((s.day-1)/seasonDays)%4);draw();menu(false);msg('Pierre contratado! Turno na fazenda das 07h às 18h.')}else msg('Contratação indisponível.')}function skill(n,req){if(s.points>0&&!s.skills.includes(n)&&(!req||s.skills.includes(req))){s.points--;s.skills.push(n);save(false);menu(false);draw()}}function menu(toggle=true){let p=$('panel');if(toggle&&p.innerHTML.includes('Árvore de cultivo')){p.innerHTML='';return}if(!toggle && !p.innerHTML.includes('Árvore de cultivo')){if(p.innerHTML.includes('<h3>Inventário</h3>')) inventory();return}p.innerHTML=`<h3>${['','Cabana','Casa rural','Mansão','Fortaleza','Castelo'][s.house]} • ${s.points} ponto(s)</h3><button onclick="buy()">5 sementes / 10 ouro</button><button onclick="upgrade()" ${s.house===5?'disabled':''}>Melhorar casa / ${s.house*100}</button><button onclick="hire()" ${s.worker?'disabled':''}>${s.worker?'Pierre · Agricultor contratado':'Contratar Pierre (agricultor) · 40 ouro + '+dailyWage+' por noite'}</button><p>Árvore de cultivo</p><button onclick="skill('Cultivador','')" ${s.skills.includes('Cultivador')||!s.points?'disabled':''}>Cultivador ${s.skills.includes('Cultivador')?'✓':''}</button> → <button onclick="skill('Colheita fértil','Cultivador')" ${!s.skills.includes('Cultivador')||s.skills.includes('Colheita fértil')||!s.points?'disabled':''}>Colheita fértil (+11 ouro)</button><p>Versão 0.5.4 • ${s.worker ? 'Pierre · Agricultor · 07h–18h · diária de '+dailyWage+' ouro · ouro acumulado: '+s.farmhandGold : 'A diária do agricultor é paga ao dormir.'}</p>${closePanel}`}document.querySelectorAll('[data-d]').forEach(b=>{const release=e=>{if(touchHeld.delete(e.pointerId)) faceRemaining()};b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);const d=b.dataset.d.split(',').map(Number);movementInput(d,e.pointerId)});for(const event of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(event,release)});
 const spriteCache=new Map();
 const villagers={
  Pierre:['#76503a','#bd8963','hat','can',1.05,.98],Aldo:['#c1b8a0','#aa7956','cap','rod',1.08,1],
@@ -1077,4 +1182,4 @@ document.addEventListener('keydown',e=>{if($('farms').open)return;let k=e.key.to
 if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return;
 if(k==='p'){e.preventDefault();if(!e.repeat)openTimeModal('Jogo pausado','Continuar');return}
 if($('panel').innerHTML&&!keyDirs[k]){if(k==='escape'||k==='i'){e.preventDefault();$('panel').innerHTML='';lastTime=0}return}
-let d=keyDirs[k];if(d){e.preventDefault();if(!held.has(k)){movementInput(d,k)}}else if(/^[0-9]$/.test(k)){e.preventDefault();equip((Number(k)+9)%10)}else if(k===' '){e.preventDefault();if(!e.repeat)act()}else if(k==='e'){if(!e.repeat){if(nearBox())openSale();else harvest()}}else if(k==='i'){if(!e.repeat)inventory()}else if(k==='escape')$('panel').innerHTML=''});document.addEventListener('keyup',e=>{const k=e.key.toLowerCase();if(held.delete(k))faceRemaining()});function faceRemaining(){const remaining=[...held.values()];if(remaining.length)face(remaining[remaining.length-1])}function clearMovement(){held.clear();walking=false}window.addEventListener('pagehide',()=>save(false));window.addEventListener('blur',clearMovement);document.addEventListener('visibilitychange',()=>{lastTime=0;if(document.hidden){clearMovement();save(false)}});document.addEventListener('focusin',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))clearMovement()});c.addEventListener('wheel',e=>{e.preventDefault();equip((selected+(e.deltaY>0?1:9))%10)},{passive:false});migrateFarmGrid();restoreFooting();renderBar();if(!inWorld)openFarms();frame();if(s.introSword)openTimeModal('Gael lhe entrega a espada enferrujada.','Guardar espada');</script></html>
+let d=keyDirs[k];if(d){e.preventDefault();if(!held.has(k)){movementInput(d,k)}}else if(/^[0-9]$/.test(k)){e.preventDefault();equip((Number(k)+9)%10)}else if(k===' '){e.preventDefault();if(!e.repeat)act()}else if(k==='e'){if(!e.repeat){if(nearBox())openSale();else harvest()}}else if(k==='i'){if(!e.repeat)inventory()}else if(k==='escape')$('panel').innerHTML=''});document.addEventListener('keyup',e=>{const k=e.key.toLowerCase();if(held.delete(k))faceRemaining()});function faceRemaining(){const remaining=[...held.values()];if(remaining.length)face(remaining[remaining.length-1])}function clearMovement(){held.clear();walking=false}window.addEventListener('pagehide',()=>save(false));window.addEventListener('blur',clearMovement);document.addEventListener('visibilitychange',()=>{lastTime=0;if(document.hidden){clearMovement();save(false)}});document.addEventListener('focusin',e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))clearMovement()});c.addEventListener('wheel',e=>{e.preventDefault();equip((selected+(e.deltaY>0?1:9))%10)},{passive:false});migrateFarmGrid();if(s.area==='civic'){s.area='village';visual.x=s.x=17;visual.y=s.y=4.25}restoreFooting();renderBar();if(!inWorld)openFarms();frame();if(s.introSword)openTimeModal('Gael lhe entrega a espada enferrujada.','Guardar espada');</script></html>
