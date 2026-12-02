@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Everroot • 0.5.5</title><style>*{box-sizing:border-box}body{margin:0;background:#182c29;color:#f5e5bc;font:16px monospace;text-align:center}canvas{width:min(100%,768px);image-rendering:pixelated;background:#71984e;display:block;margin:auto;touch-action:none}button,select{background:#354d40;color:#fff0ce;border:2px solid #b69a64;padding:10px;margin:3px;border-radius:5px;font:inherit;touch-action:manipulation}#hud{padding:8px}#log{min-height:40px;padding:8px}#panel{max-width:768px;margin:auto}h2{margin:8px}button:disabled{opacity:.45}body{background:radial-gradient(ellipse at top,#314c3d,#142622 75%);font-family:system-ui,sans-serif}h2{letter-spacing:.22em;color:#f0d59a;text-shadow:2px 3px #101e19}canvas{border:3px solid #b69a64;border-radius:8px;box-shadow:0 6px 24px #0007}#hud{background:#263e33;border:1px solid #8d8058;border-radius:8px;max-width:768px;margin:8px auto;font-size:13px}button,select{font-size:14px;background:linear-gradient(#50694b,#304637);box-shadow:0 2px #101f19}button:active{transform:translateY(2px)}#log{color:#e5d4a6;font-size:14px}#panel:not(:empty){background:#293e32;border:1px solid #b69a64;border-radius:10px;padding:12px;margin:10px auto} .controls{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}.pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(3,42px)}.pad button{margin:2px;padding:0;touch-action:none;user-select:none}.actions{display:flex;flex-direction:column;gap:3px} @media(min-width:800px){.controls{gap:40px}} body{background:radial-gradient(ellipse at top,#303b30,#111519 80%);color:#e6d5b6}button{background:linear-gradient(#654a36,#30251f);border-color:#9f8052;border-radius:2px}#hud{background:#1c2020;border:2px solid #8e754b;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}#hotbar{display:grid;grid-template-columns:repeat(10,1fr);max-width:640px;margin:8px auto 0;padding:3px;background:#201713;border:3px ridge #96734a;gap:2px}#hotbar button{min-width:0;aspect-ratio:1;margin:0;padding:2px;position:relative;background:linear-gradient(#493124,#251b18);border:2px solid #715337}#hotbar button.active{border:2px solid #f0cc78;background:#6e5031;box-shadow:inset 0 0 0 2px #251a12}#hotbar svg{width:75%;height:75%;display:block;margin:auto;image-rendering:pixelated}#hotbar small{position:absolute;left:3px;top:0;font-size:10px}#hotbar b{position:absolute;right:2px;bottom:1px;font-size:10px}#equipped{font-size:12px;color:#d8b577}.meter{display:inline-flex;align-items:center;gap:4px;font-size:11px}.track{width:86px;height:13px;background:#171319;border:2px ridge #a7a5a1;display:inline-block;text-align:left}.fill{height:100%;display:block;background:linear-gradient(#fa7b61,#a01527)}.energy{background:linear-gradient(#b4d86c,#416f33)}.orb{width:32px;height:32px;border:3px ridge #a7a5a1;border-radius:50%;display:grid;place-items:center;color:white;font-size:9px;text-shadow:1px 1px #000}#panel:not(:empty){background:#252321;border-color:#9b784c}canvas{border-color:#8b7149;border-radius:2px} @media(pointer:fine){.pad{display:none}} body{background:radial-gradient(ellipse at top,#2e3633,#15191e 55%,#101216);color:#e9dfc9}
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Everroot • 0.5.6</title><style>*{box-sizing:border-box}body{margin:0;background:#182c29;color:#f5e5bc;font:16px monospace;text-align:center}canvas{width:min(100%,768px);image-rendering:pixelated;background:#71984e;display:block;margin:auto;touch-action:none}button,select{background:#354d40;color:#fff0ce;border:2px solid #b69a64;padding:10px;margin:3px;border-radius:5px;font:inherit;touch-action:manipulation}#hud{padding:8px}#log{min-height:40px;padding:8px}#panel{max-width:768px;margin:auto}h2{margin:8px}button:disabled{opacity:.45}body{background:radial-gradient(ellipse at top,#314c3d,#142622 75%);font-family:system-ui,sans-serif}h2{letter-spacing:.22em;color:#f0d59a;text-shadow:2px 3px #101e19}canvas{border:3px solid #b69a64;border-radius:8px;box-shadow:0 6px 24px #0007}#hud{background:#263e33;border:1px solid #8d8058;border-radius:8px;max-width:768px;margin:8px auto;font-size:13px}button,select{font-size:14px;background:linear-gradient(#50694b,#304637);box-shadow:0 2px #101f19}button:active{transform:translateY(2px)}#log{color:#e5d4a6;font-size:14px}#panel:not(:empty){background:#293e32;border:1px solid #b69a64;border-radius:10px;padding:12px;margin:10px auto} .controls{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}.pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(3,42px)}.pad button{margin:2px;padding:0;touch-action:none;user-select:none}.actions{display:flex;flex-direction:column;gap:3px} @media(min-width:800px){.controls{gap:40px}} body{background:radial-gradient(ellipse at top,#303b30,#111519 80%);color:#e6d5b6}button{background:linear-gradient(#654a36,#30251f);border-color:#9f8052;border-radius:2px}#hud{background:#1c2020;border:2px solid #8e754b;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}#hotbar{display:grid;grid-template-columns:repeat(10,1fr);max-width:640px;margin:8px auto 0;padding:3px;background:#201713;border:3px ridge #96734a;gap:2px}#hotbar button{min-width:0;aspect-ratio:1;margin:0;padding:2px;position:relative;background:linear-gradient(#493124,#251b18);border:2px solid #715337}#hotbar button.active{border:2px solid #f0cc78;background:#6e5031;box-shadow:inset 0 0 0 2px #251a12}#hotbar svg{width:75%;height:75%;display:block;margin:auto;image-rendering:pixelated}#hotbar small{position:absolute;left:3px;top:0;font-size:10px}#hotbar b{position:absolute;right:2px;bottom:1px;font-size:10px}#equipped{font-size:12px;color:#d8b577}.meter{display:inline-flex;align-items:center;gap:4px;font-size:11px}.track{width:86px;height:13px;background:#171319;border:2px ridge #a7a5a1;display:inline-block;text-align:left}.fill{height:100%;display:block;background:linear-gradient(#fa7b61,#a01527)}.energy{background:linear-gradient(#b4d86c,#416f33)}.orb{width:32px;height:32px;border:3px ridge #a7a5a1;border-radius:50%;display:grid;place-items:center;color:white;font-size:9px;text-shadow:1px 1px #000}#panel:not(:empty){background:#252321;border-color:#9b784c}canvas{border-color:#8b7149;border-radius:2px} @media(pointer:fine){.pad{display:none}} body{background:radial-gradient(ellipse at top,#2e3633,#15191e 55%,#101216);color:#e9dfc9}
 h2{font-family:Georgia,serif;font-size:clamp(24px,4vw,36px);font-weight:normal;color:#e0c790;letter-spacing:.24em;text-shadow:0 2px #151216}
 .game-frame{position:relative;max-width:768px;margin:auto;isolation:isolate}
 .game-frame:before{content:"";position:absolute;z-index:1;pointer-events:none;inset:3px;opacity:.32;background:radial-gradient(ellipse 61% 10% at 20% 42%,#b5c4bd4d,transparent),radial-gradient(ellipse 65% 8% at 78% 68%,#bec6d03d,transparent);animation:mist 18s ease-in-out infinite alternate}
@@ -147,7 +147,13 @@ function moveAxis(axis, delta, limit) {
   if (!delta) return;
   const start = s[axis];
   let end = Math.max(0, Math.min(limit, start + delta));
-  const blocked = value => axis === 'x' ? obstacleAt(value, s.y) : obstacleAt(s.x, value);
+  const area=localArea(),overlappingNpc=npcAt(area,s.x,s.y);
+  function blocked(value){
+    const x=axis==='x'?value:s.x,y=axis==='y'?value:s.y;
+    if(obstacleAt(x,y))return true;
+    const resident=npcAt(area,x,y);
+    return resident&&resident!==overlappingNpc;
+  }
   if (blocked(end)) {
     let free = start;
     for (let i = 0; i < 12; i++) {
@@ -256,6 +262,7 @@ function drawRock(X,Y,variant){
   shape('#48545b',[[20,22],[24,19],[26,22],[22,26],[18,25]]);
   rect(X+11,Y+25,3,1,variant===2?'#758350':'#81918f');
 }
+const pierreDoor=[100,91,18,27];
 const cottage=[76,70,72,48], well=[237,155,26,15], bench=[320,144,47,12];
 const villageTrees=[[16,32],[182,42],[342,48],[406,58],[42,188],[116,224],[389,214],[414,179]];
 const dawn=360, shiftStart=420, shiftEnd=1080, endOfDay=26*60, seasonDays=30;
@@ -419,16 +426,60 @@ const locals=[
 ];
 const buildings={
  beach:[[479,275,106,65,'Peixaria da Maré','#526975','fishshop']],
- mountain:[[70,393,110,62,'Forja de Bento','#655863'],[359,391,102,62,'Oficina de Iara','#8e7253'],[557,180,115,67,'Guilda da Vigília','#665575','guild']],
- enchanted:[[719,104,78,46,'Casa de Lina','#58716a']],
- village:[[500,53,119,67,'Prefeitura','#695879','hall'],[636,60,94,63,'Casa e arquivo de Mila','#666d82'],[740,222,109,63,'Casa e olaria de Tomé','#946452'],[97,233,101,59,'Mercado da praça','#9b7756']]
+ mountain:[[70,393,110,62,'Forja de Bento','#655863','bentohome'],[359,391,102,62,'Oficina de Iara','#8e7253','iarahome'],[557,180,115,67,'Guilda da Vigília','#665575','guild'],[664,389,98,58,'Casa de Gael','#5e697e','gaelhome']],
+ enchanted:[[719,104,78,46,'Casa de Lina','#58716a','linahome']],
+ village:[[500,53,119,67,'Prefeitura','#695879','hall'],[636,60,94,63,'Casa e arquivo de Mila','#666d82','milahome'],[740,222,109,63,'Casa e olaria de Tomé','#946452','tomehome'],[97,233,101,59,'Mercado da praça','#9b7756','market'],[417,253,106,62,'Casa de Cora','#76668b','corahome']]
 };
-const interiors=['fishshop','fishhome','hall','guild','dungeon','mine','cave'];
+const homeDesigns={
+  pierrehome:['Casa de Pierre','#547451','#966a49','#9c9a56','sementes','Pierre'],
+  milahome:['Casa e arquivo de Mila','#686680','#866552','#64678f','livros','Mila'],
+  tomehome:['Casa e olaria de Tomé','#89604e','#ab795d','#aa5942','vasos','Tomé'],
+  corahome:['Casa de Cora','#827188','#a28264','#856291','mapa','Cora'],
+  bentohome:['Casa e forja de Bento','#535765','#716965','#875847','forja','Bento'],
+  iarahome:['Casa e oficina de Iara','#82704e','#a4784e','#6f824a','madeira','Iara'],
+  gaelhome:['Casa de Gael','#4c596c','#79634e','#69688a','trofeus','Gael'],
+  linahome:['Casa de Lina','#547569','#94795a','#5e9373','plantas','Lina'],
+  fishhome:['Casa de Aldo e Nara','#58727e','#917250','#5d8194','rede','Aldo']
+};
+const interiors=['fishshop','fishhome','hall','guild','dungeon','mine','cave','market',...Object.keys(homeDesigns).filter(id=>id!=='fishhome')];
 const theme={fishshop:['#846f57','#ada087'],fishhome:['#766451','#a08767'],
  civic:['#526449','#a5967f'],beach:['#c3af83','#d5bf94'],mountain:['#716f69','#a49680'],
  enchanted:['#385d54','#808371'],cursed:['#373c44','#716758'],
  cave:['#36444a','#596d72'],dungeon:['#3e3c49','#68616c'],mine:['#48454a','#75695e'],guild:['#51443c','#806b52'],hall:['#685d51','#9c8973']
 };
+for(const [id,[name,wall,floor,accent]] of Object.entries(homeDesigns)){
+  areaNames[id]=name;
+  theme[id]=[floor,accent];
+}
+theme.market=['#8f7054','#c69f71'];areaNames.market='Mercado da praça';
+const doorway=[224,213,32,24], undergroundExit=[224,210,32,23];
+const upstairs=[327,60,38,28], fishCounter=[178,145,106,17];
+const stoneRooms=new Set(['mine','dungeon','cave']);
+const shopCounters={fishshop:fishCounter,market:[148,134,184,20],hall:[192,89,96,14],guild:[192,89,96,14]};
+const homeFurniture=[[79,86,68,51],[331,85,68,43],[84,155,66,29],[343,150,52,27]];
+function entryArea(room){
+  if(homeDesigns[room]&&(s.clock<9*60||s.clock>=18*60)){
+    return msg('A casa está fechada. Horário de visitas: 09:00 às 18:00.');
+  }
+  relocate(room,7,5.05,[0,-1]);
+}
+function buildingDoor([x,y,w,h,, ,room]){
+  return [room==='fishshop'?x+43:x+Math.floor(w/2)-10,y+h-30,20,32];
+}
+function returnToDoor(area,door){
+  const [x,y,w,h]=door;
+  relocate(area,(x+w/2-16)/32,(y+h+8-27)/32,[0,1]);
+}
+function leaveInterior(area){
+  if(area==='fishhome')return returnToDoor('fishshop',upstairs);
+  if(area==='pierrehome')return returnToDoor('village',pierreDoor);
+  if(area==='dungeon')return relocate('farm',25.6,3.65,[0,1]);
+  if(area==='mine')return relocate('mountain',19,3.45,[0,1]);
+  if(area==='cave')return relocate('cursed',11,5.45,[0,1]);
+  const parent=Object.keys(buildings).find(id=>buildings[id].some(b=>b[6]===area));
+  if(parent)return returnToDoor(parent,buildingDoor(buildings[parent].find(b=>b[6]===area)));
+}
+function interiorExit(area){return stoneRooms.has(area)?undergroundExit:doorway}
 const groves={cursed:[[55,50],[112,61],[145,43],[270,53],[345,72],[64,193],[140,211],[297,190],[383,214]],
  enchanted:[[61,45],[105,77],[163,44],[284,50],[420,52],[75,212],[149,220],[302,214],[396,215]]};
 for(let y=48;y<535;y+=69)for(let x=70;x<905;x+=73){
@@ -598,9 +649,39 @@ function drawElderTree(){
   g.restore();
 }
 function shapeWorld(color,points){pixelShape(g,color,points)}
+function residentsAt(area){
+  const visitingHomes=s.clock>=16*60;
+  const homeFor=name=>Object.keys(homeDesigns).find(id=>homeDesigns[id][5]===name||(id==='fishhome'&&name==='Nara'));
+  const present=locals.filter(p=>p[2]===area&&!(visitingHomes&&homeFor(p[0])));
+  if(visitingHomes&&homeDesigns[area]){
+    for(const p of locals.filter(p=>homeFor(p[0])===area)){
+      const resident=p.slice();
+      [resident[2],resident[3],resident[4]]=[area,p[0]==='Nara'?266:201,91];
+      present.push(resident);
+    }
+    if(area==='pierrehome'&&pierrePose().mode==='home'){
+      present.push(['Pierre','agricultor',area,201,91,'#826640','Gosto de separar as sementes antes que escureça.']);
+    }
+  }
+  return present;
+}
+function pierreOutside(p){return p.mode!=='home'||s.clock<16*60}
+function npcFoot(person){return [person[3]+5,person[4]+17,12,6]}
+function npcAt(area,x,y){
+  const overlaps=([left,top,w,h])=>x*32+10<left+w&&x*32+22>left&&y*32+24<top+h&&y*32+30>top;
+  const person=residentsAt(area).find(p=>overlaps(npcFoot(p)));
+  if(person)return person[0];
+  if(area==='farm'||area==='village'){
+    const p=pierrePose();
+    if(p.area===area&&pierreOutside(p)&&overlaps([p.x+10,p.y+24,12,6]))return 'Pierre';
+  }
+  return null;
+}
 function districtHit(a,x,y){
   const l=x*32+10,t=y*32+24;
   const hit=([ox,oy,w,h])=>l<ox+w&&l+12>ox&&t<oy+h&&t+6>oy;
+  if(shopCounters[a]&&hit(shopCounters[a]))return true;
+  if(homeDesigns[a]&&(l<61||l+12>419||t<76||t+6>241||homeFurniture.some(hit)))return true;
   if((regionalWalls[a]||[]).some(hit)||(buildings[a]||[]).some(hit)||(groves[a]||[]).some(([tx,ty])=>!resourceRemoved(a,tx,ty)&&hit([tx+10,ty+17,12,13]))||(mineralSites[a]||[]).some(([tx,ty])=>!resourceRemoved(a,tx,ty)&&hit([tx+5,ty+15,23,13])))return true;
   if(a==='enchanted'&&elderRoots.some(hit))return true;
   return a==='beach'&&[[l,t],[l+12,t],[l,t+6],[l+12,t+6]].some(([x,y])=>beachWater(x,y));
@@ -726,7 +807,7 @@ function fishMenu(){
   $('panel').innerHTML='<h3>Peixaria da Maré</h3><p>Aldo e Nara · Ouro '+s.gold+'</p><button onclick="buySeafood(false)">Peixe · 8 ouro</button><button onclick="buySeafood(true)">Mariscos · 5 ouro</button>'+closePanel;
 }
 function buySeafood(shell){
-  if(s.area!=='fishshop'||!nearObject([185,149,90,12],23))return;
+  if(s.area!=='fishshop'||!nearObject(fishCounter,20))return;
   const price=shell?5:8,key=shell?'shellfish':'fish';if(s.gold<price)return msg('Ouro insuficiente.');
   s.gold-=price;s[key]=(s[key]||0)+1;save(false);fishMenu();hud(Math.floor((s.day-1)/seasonDays)%4);msg('Compra guardada no inventário.');
 }
@@ -797,6 +878,64 @@ function paintRegionalTerrain(a){
     rect(x+1,y+16,5,8,'#c59459');rect(x+w-6,y+16,5,8,'#c59459');
   }
 }
+function drawExit([x,y,w,h],stone=false){
+  if(stone){stairs(x,y);rect(x+11,y+h-3,10,2,'#eed49b');return;}
+  rect(x-3,y-4,w+6,h+7,'#47342b');
+  rect(x,y-2,w,h,'#a47b50');rect(x+4,y+1,w-8,h-1,'#2f3031');
+  rect(x+5,y+h-5,w-10,6,'#a98159');
+  rect(x+10,y+h-3,w-20,3,'#e4c08d');
+}
+function drawHome(a){
+  const [,wall,floor,accent,detail]=homeDesigns[a];
+  rect(0,0,480,288,'#25212a');
+  rect(56,43,368,203,'#3c302d');
+  rect(61,49,358,29,wall);rect(61,78,358,163,floor);
+  for(let y=82;y<238;y+=10){
+    rect(61,y,358,1,'#46313255');
+    for(let x=70+y%3*16;x<415;x+=53)rect(x,y,1,9,'#46313255');
+  }
+  for(const x of [123,324])facadeWindow(x,55,25,18);
+  rect(185,108,103,79,'#443139');rect(188,111,97,73,accent);
+  rect(193,116,87,63,'#e3c79965');
+  for(let x=194;x<279;x+=8){rect(x,115,3,3,'#edc889');rect(x,176,3,3,'#edc889')}
+  const [bx,by,bw,bh]=homeFurniture[0];
+  rect(bx,by,bw,bh,'#563e33');rect(bx+4,by+3,bw-8,bh-9,'#e3cfaa');
+  rect(bx+8,by+6,23,10,'#faf0d3');rect(bx+36,by+6,22,10,'#faf0d3');
+  rect(bx+4,by+20,bw-8,bh-24,accent);rect(bx+4,by+22,bw-8,3,'#e3c79999');
+  const [sx,sy,sw,sh]=homeFurniture[1];
+  rect(sx,sy,sw,sh,'#4c3932');rect(sx+3,sy+2,sw-6,sh-5,'#6d4d3c');
+  for(const y of [sy+12,sy+28])rect(sx+2,y,sw-4,3,'#bb9163');
+  const [tx,ty,tw,th]=homeFurniture[2];
+  rect(tx,ty,tw,th,'#594236');rect(tx+2,ty+1,tw-4,th-7,'#aa8053');rect(tx+5,ty+5,tw-10,2,'#d2aa72');
+  const [cx,cy,cw,ch]=homeFurniture[3];
+  rect(cx,cy,cw,ch,'#5c4034');rect(cx+3,cy+4,cw-6,ch-8,accent);
+  rect(cx+4,cy+ch-5,cw-8,3,'#a2724e');
+  for(let i=0;i<6;i++){
+    const x=sx+6+i*9;
+    if(detail==='livros'){rect(x,sy+4+i%3,6,8-i%3,i%2?'#7e8f99':'#b5755b');rect(x+1,sy+7,4,1,'#e8c690')}
+    else if(detail==='plantas'||detail==='sementes'){
+      rect(x,sy+7,6,5,'#b47754');rect(x+1,sy+3,4,4,i%2?'#96a960':'#658b59');
+    }else if(detail==='vasos'){rect(x,sy+7,7,5,i%2?'#bf805d':'#d3a081');rect(x+1,sy+5,5,2,'#9e5d49')}
+    else if(detail==='trofeus'){
+      rect(x+1,sy+4,6,4,'#dbc176');rect(x+3,sy+8,2,4,'#ae8e58');
+    }else if(detail==='madeira'){rect(x,sy+7,8,3,'#bd935e')}
+    else if(detail==='forja'){rect(x+3,sy+4,2,8,'#d4a575');rect(x+1,sy+3,6,3,'#afb9b9')}
+  }
+  if(detail==='mapa'){rect(tx+15,ty+4,30,14,'#e7d4a3');rect(tx+21,ty+8,13,2,'#a88d70');rect(tx+30,ty+11,9,2,'#779b8c')}
+  else if(detail==='rede'){
+    for(let x=sx+5;x<sx+sw-6;x+=7)rect(x,sy+4,1,24,'#d2b98a');
+    for(let y=sy+6;y<sy+25;y+=5)rect(sx+5,y,sw-10,1,'#af926b');
+    rect(tx+14,ty+5,31,12,'#668b98');rect(tx+20,ty+9,17,2,'#d0dbbf');
+  }else if(detail==='forja'){
+    rect(tx+18,ty+5,26,9,'#434951');rect(tx+24,ty+12,12,5,'#59636b');
+    rect(tx+39,ty+7,8,2,'#919b9b');
+  }else if(detail==='vasos'){rect(tx+21,ty+5,15,9,'#b86e52');rect(tx+19,ty+4,19,2,'#df9a71')}
+  else if(detail==='madeira'){for(let y=ty+4;y<ty+15;y+=4)rect(tx+13,y,31,2,'#ddac70')}
+  else if(detail==='livros'){rect(tx+20,ty+5,22,10,'#e7d8b0');rect(tx+30,ty+5,2,10,'#8b715d')}
+  else if(detail==='plantas'){rect(tx+23,ty+9,11,8,'#bd825d');rect(tx+25,ty+3,8,7,'#82a874')}
+  else if(detail==='sementes'){for(let x=tx+12;x<tx+44;x+=11)rect(x,ty+5,7,9,'#e0bd84')}
+  else{rect(tx+17,ty+6,27,9,'#7f92a5');rect(tx+19,ty+7,20,2,'#c7c6af')}
+}
 function drawDistrict(a){
   const [ground,path]=theme[a],[cols,rows]=dimensions(a),cam=camera();g.save();g.translate(-cam.x,-cam.y);rect(0,0,cols*32,rows*32,ground);
   for(let i=0;i<420;i++)rect(i*79%(cols*32-5),(i*61+Math.floor(i/13)*11)%(rows*32-3),3,1,'#ffffff13');
@@ -807,20 +946,26 @@ function drawDistrict(a){
   if(a==='beach')drawCoast();
 
   paintRegionalTerrain(a);
-  if(interiors.includes(a)){
+  if(homeDesigns[a])drawHome(a);
+  else if(interiors.includes(a)){
     rect(46,39,388,36,a==='mine'?'#3c3836':'#504954');rect(48,75,384,4,'#847667');
-    if(a==='fishshop'||a==='fishhome')drawFishRoom(a);
+    if(a==='fishshop')drawFishRoom(a);
+    else if(a==='market'){
+      const [x,y,w,h]=shopCounters.market;
+      rect(x,y,w,h,'#6e4c38');rect(x,y,w,5,'#c19965');
+      for(let col=x+9;col<x+w-15;col+=26){rect(col,y-5,16,7,'#9f7445');rect(col+3,y-4,9,5,col%2?'#ad6054':'#799456')}
+    }
     else if(a==='guild'||a==='hall'){rect(192,89,96,14,'#876b50');rect(196,102,8,9,'#59493d');rect(274,102,8,9,'#59493d');}
     else if(!wideMaps[a])for(const x of [67,130,308,367]){rect(x,84,18,41,'#606168');rect(x-4,119,26,8,'#77746f');rect(x+3,82,7,8,'#91a5aa')}
-    stairs(224,210);
   }
+  if(interiors.includes(a))drawExit(interiorExit(a),stoneRooms.has(a));
   paintWalls(true);
   const layers=[];
   for(const b of buildings[a]||[])layers.push([b[1]+b[3],()=>drawBuilding(b)]);
   for(const [x,y] of groves[a]||[])if(!resourceRemoved(a,x,y))layers.push([y+30,()=>tree(x,y)]);
   for(const [x,y,type] of mineralSites[a]||[])if(!resourceRemoved(a,x,y))layers.push([y+28,()=>drawMineral(x,y,type)]);
   if(a==='enchanted')layers.push([279,drawElderTree]);
-  for(const p of locals)if(p[2]===a)layers.push([p[4]+23,()=>drawLocal(p,p[3],p[4])]);
+  for(const p of residentsAt(a))layers.push([p[4]+23,()=>drawLocal(p,p[3],p[4])]);
   if(s.introSword && (a==='mine'||a==='dungeon'||a==='cave'))layers.push([201,()=>drawLocal(locals[4],254,178)]);
   layers.push([s.y*32+30,()=>hero(visual.x*32,visual.y*32,walking?Math.sin(walkPhase)*2:0)]);
   layers.sort((a,b)=>a[0]-b[0]).forEach(v=>v[1]());
@@ -836,25 +981,21 @@ function delve(a){
   if(s.introSword)openTimeModal('Gael, chefe da guilda, desce os degraus atrás de você. “Antes de avançar, pegue esta espada. A lâmina tem ferrugem, mas ainda serve.” Você recebeu a Espada Enferrujada (tecla 0).','Guardar espada');
 }
 function districtAction(a){
-  if(interiors.includes(a)&&nearObject([224,210,32,23],32)){
-    if(a==='fishshop')relocate('beach',16.1,10.15,[0,1]);
-    if(a==='fishhome')relocate('fishshop',10.3,2.3,[0,1]);
-    if(a==='dungeon')relocate('farm',25.6,3.65,[0,1]);
-    if(a==='mine')relocate('mountain',19,3.45,[0,1]);
-    if(a==='cave')relocate('cursed',11,5.45,[0,1]);
-    if(a==='guild')relocate('mountain',18.7,7.45,[0,1]);
-    if(a==='hall')relocate('village',17,3.55,[0,1]);return;
-  }
-  if(a==='fishshop'&&nearObject([327,60,38,28],28))return relocate('fishhome',7,5.4,[0,-1]);
-  if(a==='fishshop'&&nearObject([185,149,90,12],23))return fishMenu();
+  if(interiors.includes(a)&&nearObject(interiorExit(a),20))return leaveInterior(a);
+  if(a==='fishshop'&&nearObject(upstairs,18))return entryArea('fishhome');
+  if(a==='fishshop'&&nearObject(fishCounter,20))return fishMenu();
+  if(a==='market'&&nearObject(shopCounters.market,20))return openTimeModal('Mercado da praça · Sementes','Fechar mercado');
   if(a==='mountain'&&nearObject(mineMouth,26))return delve('mine');
   if(a==='cursed'&&nearObject(caveMouth,26))return delve('cave');
-  for(const p of locals)if(p[2]===a && nearObject([p[3],p[4]+10,22,14],26))return openTimeModal(p[0]+' · '+p[1]+' — “'+p[6]+'”','Encerrar conversa');
-  for(const b of buildings[a]||[])if(nearObject(b,28)){
-    if(b[6])return relocate(b[6],7,5.4,[0,-1]);
-    return msg(b[4]);
-  }
+  const building=(buildings[a]||[]).find(b=>nearObject(buildingDoor(b),20));
+  if(building?.[6])return entryArea(building[6]);
+  const person=residentsAt(a).find(p=>nearObject(npcFoot(p),22));
+  if(person)return speakTo(person);
+  if(building)return msg(building[4]);
   msg(areaNames[a]);
+}
+function speakTo(person){
+  return openTimeModal(person[0]+' · '+person[1]+' — “'+person[6]+'”','Encerrar conversa');
 }
 
 function villageObstacle(x,y){
@@ -875,10 +1016,10 @@ function travel(){
 }
 function villageAction(){
   const p=pierrePose();
-  if(p.area==='village' && nearPierre(p))talkToPierre(p);
-  else if(nearObject(cottage,24))msg(p.mode==='home'?'Casa de Pierre · Ele está no quintal.':p.mode==='walk'?'Casa de Pierre · Ele está a caminho.':'Casa de Pierre · Ele está na fazenda.');
+  if(nearObject(pierreDoor,20))return entryArea('pierrehome');
+  if(p.area==='village' && pierreOutside(p) && nearPierre(p))talkToPierre(p);
   else if(nearObject(well,24))msg('O balde repousa no fundo do poço.');
-  else if(buildings.village.some(b=>nearObject(b,28)))districtAction('village');
+  else if(buildings.village.some(b=>nearObject(buildingDoor(b),20))||residentsAt('village').some(p=>nearObject(npcFoot(p),22)))districtAction('village');
   else msg('Ao norte fica a fazenda. A leste, a trilha segue para o moinho de Beira-Rio.');
 }
 
@@ -911,8 +1052,8 @@ function drawVillage(){
   layer(170,()=>{rect(237,154,26,16,'#726f69');rect(240,151,20,8,'#343d40');rect(237,139,3,18,'#66513c');rect(260,139,3,18,'#66513c');rect(233,136,34,6,'#655050');rect(248,142,2,11,'#b8a78b')});
   layer(156,()=>{rect(320,144,47,5,'#84634b');rect(320,151,47,4,'#a18260');rect(323,155,4,4,'#493c33');rect(360,155,4,4,'#493c33')});
   for(const b of buildings.village)layer(b[1]+b[3],()=>drawBuilding(b));
-  for(const p of locals)if(p[2]==='village')layer(p[4]+23,()=>drawLocal(p,p[3],p[4]));
-  const p=pierrePose();if(p.area==='village')layer(p.y+30,()=>paintPierre(p));
+  for(const p of residentsAt('village'))layer(p[4]+23,()=>drawLocal(p,p[3],p[4]));
+  const p=pierrePose();if(p.area==='village'&&pierreOutside(p))layer(p.y+30,()=>paintPierre(p));
   layer(visual.y*32+30,()=>hero(visual.x*32,visual.y*32,walking?Math.sin(walkPhase)*2:0));
   layers.sort((a,b)=>a[0]-b[0]).forEach(entry=>entry[1]());
   g.restore();
@@ -1088,21 +1229,25 @@ c.addEventListener('click',e=>{
   const cam=camera();const px=cam.x+(e.clientX-bounds.left-c.clientLeft)*480/c.clientWidth;
   const py=cam.y+(e.clientY-bounds.top-c.clientTop)*288/c.clientHeight;
   const hit=([x,y,w,h])=>px>=x&&px<x+w&&py>=y&&py<y+h;
+  if(!inWorld||$('timeModal').open||$('farms').open)return;
   if(inFarm()&&hit([812,89,43,21])&&nearObject([814,90,39,20],25))return delve('dungeon');
   if(theme[localArea()]){
-    const a=localArea(),targets=[...(buildings[a]||[]),...locals.filter(p=>p[2]===a).map(p=>[p[3],p[4]-4,22,30])];
-    if(interiors.includes(a))targets.push([224,210,32,23]);
-    if(a==='fishshop')targets.push([327,60,38,28],[185,149,90,12]);
+    const a=localArea(),targets=[...(buildings[a]||[]).map(buildingDoor),...residentsAt(a).map(p=>[p[3],p[4]-16,22,40])];
+    if(interiors.includes(a))targets.push(interiorExit(a));
+    if(a==='fishshop')targets.push(upstairs,fishCounter);
+    if(a==='market')targets.push(shopCounters.market);
     if(a==='mountain')targets.push(mineMouth);
     if(a==='cursed')targets.push(caveMouth);
+    const person=residentsAt(a).find(p=>hit([p[3],p[4]-16,22,40])&&nearObject(npcFoot(p),22));
+    if(person)return speakTo(person);
     if(targets.some(r=>hit(r)&&nearObject(r,32)))districtAction(a);return;
   }
   if(inFarm() && hit([776,42,134,100]) && ruinStones.some(stone=>nearObject(stone,29)))return inspectRuin();
   if(s.area==='riverside'){if(hit(millBase)||flowerBeds.some(hit))riverAction();return;}
-  const p=pierrePose();if((s.area||'farm')===p.area && hit([p.x,p.y,32,32]) && nearPierre(p)){talkToPierre(p);return;}
-  if(s.area==='village'){if(buildings.village.some(b=>hit(b)&&nearObject(b,28)))villageAction();return;}
+  const p=pierrePose();if((s.area||'farm')===p.area && pierreOutside(p) && hit([p.x,p.y,32,32]) && nearPierre(p)){talkToPierre(p);return;}
+  if(s.area==='village'){if(hit(pierreDoor)||buildings.village.some(b=>hit(buildingDoor(b)))||residentsAt('village').some(p=>hit([p[3],p[4]-16,22,40])))villageAction();return;}
   if(s.area==='cabin'){
-    const r=roomLayout();if(hit(r.bed))return sleepDay();if(hit(r.exit))return changeRoom(false);
+    const r=roomLayout();if(hit(r.bed))return sleepDay();if(hit(r.exit)&&nearObject(r.exit,24))return changeRoom(false);
   }else if(hit(farmDoor)){
     if(atDoor())changeRoom(true);else msg('Aproxime-se da porta para entrar.');
   }
@@ -1180,7 +1325,7 @@ function finishDay(rested,nextClock){
   draw();hud(Math.floor((s.day-1)/seasonDays)%4);save(false);menu(false);
   msg(worked?'Novo dia. Pierre recebeu '+dailyWage+' de ouro.':scheduled?'Ouro insuficiente para a diária. O agricultor pausou o serviço nesta noite.':'Um novo dia começa.');
 
-}function save(notice=true){if(!inWorld)return;s.selected=selected;s.direction=dir;try{localStorage.setItem(slotKey(slot),JSON.stringify(s));if(notice)msg('Progresso salvo neste navegador.')}catch(e){msg('Não foi possível salvar neste navegador.')}}function buy(){if(s.gold>=10){s.gold-=10;s.seeds+=5;renderBar();save(false);draw();menu(false)}else msg('Ouro insuficiente.')}function upgrade(){let cost=s.house*100;if(s.house<5&&s.gold>=cost){s.gold-=cost;s.house++;restoreFooting();save(false);draw();menu(false)}else msg('Melhoria indisponível.')}function hire(){if(!s.worker&&s.gold>=40){s.gold-=40;s.hireDay=s.day;s.hireMinute=s.clock;s.firstWorkDay=s.day+(s.clock>=shiftEnd?1:0);s.farmhandGold+=40;s.worker=true;save(false);hud(Math.floor((s.day-1)/seasonDays)%4);draw();menu(false);msg('Pierre contratado! Turno na fazenda das 07h às 18h.')}else msg('Contratação indisponível.')}function skill(n,req){if(s.points>0&&!s.skills.includes(n)&&(!req||s.skills.includes(req))){s.points--;s.skills.push(n);save(false);menu(false);draw()}}function menu(toggle=true){let p=$('panel');if(toggle&&p.innerHTML.includes('Árvore de cultivo')){p.innerHTML='';return}if(!toggle && !p.innerHTML.includes('Árvore de cultivo')){if(p.innerHTML.includes('<h3>Inventário</h3>')) inventory();return}p.innerHTML=`<h3>${['','Cabana','Casa rural','Mansão','Fortaleza','Castelo'][s.house]} • ${s.points} ponto(s)</h3><button onclick="buy()">5 sementes / 10 ouro</button><button onclick="upgrade()" ${s.house===5?'disabled':''}>Melhorar casa / ${s.house*100}</button><button onclick="hire()" ${s.worker?'disabled':''}>${s.worker?'Pierre · Agricultor contratado':'Contratar Pierre (agricultor) · 40 ouro + '+dailyWage+' por noite'}</button><p>Árvore de cultivo</p><button onclick="skill('Cultivador','')" ${s.skills.includes('Cultivador')||!s.points?'disabled':''}>Cultivador ${s.skills.includes('Cultivador')?'✓':''}</button> → <button onclick="skill('Colheita fértil','Cultivador')" ${!s.skills.includes('Cultivador')||s.skills.includes('Colheita fértil')||!s.points?'disabled':''}>Colheita fértil (+11 ouro)</button><p>Versão 0.5.5 • ${s.worker ? 'Pierre · Agricultor · 07h–18h · diária de '+dailyWage+' ouro · ouro acumulado: '+s.farmhandGold : 'A diária do agricultor é paga ao dormir.'}</p>${closePanel}`}document.querySelectorAll('[data-d]').forEach(b=>{const release=e=>{if(touchHeld.delete(e.pointerId)) faceRemaining()};b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);const d=b.dataset.d.split(',').map(Number);movementInput(d,e.pointerId)});for(const event of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(event,release)});
+}function save(notice=true){if(!inWorld)return;s.selected=selected;s.direction=dir;try{localStorage.setItem(slotKey(slot),JSON.stringify(s));if(notice)msg('Progresso salvo neste navegador.')}catch(e){msg('Não foi possível salvar neste navegador.')}}function buy(){if(s.gold>=10){s.gold-=10;s.seeds+=5;renderBar();save(false);draw();menu(false)}else msg('Ouro insuficiente.')}function upgrade(){let cost=s.house*100;if(s.house<5&&s.gold>=cost){s.gold-=cost;s.house++;restoreFooting();save(false);draw();menu(false)}else msg('Melhoria indisponível.')}function hire(){if(!s.worker&&s.gold>=40){s.gold-=40;s.hireDay=s.day;s.hireMinute=s.clock;s.firstWorkDay=s.day+(s.clock>=shiftEnd?1:0);s.farmhandGold+=40;s.worker=true;save(false);hud(Math.floor((s.day-1)/seasonDays)%4);draw();menu(false);msg('Pierre contratado! Turno na fazenda das 07h às 18h.')}else msg('Contratação indisponível.')}function skill(n,req){if(s.points>0&&!s.skills.includes(n)&&(!req||s.skills.includes(req))){s.points--;s.skills.push(n);save(false);menu(false);draw()}}function menu(toggle=true){let p=$('panel');if(toggle&&p.innerHTML.includes('Árvore de cultivo')){p.innerHTML='';return}if(!toggle && !p.innerHTML.includes('Árvore de cultivo')){if(p.innerHTML.includes('<h3>Inventário</h3>')) inventory();return}p.innerHTML=`<h3>${['','Cabana','Casa rural','Mansão','Fortaleza','Castelo'][s.house]} • ${s.points} ponto(s)</h3><button onclick="buy()">5 sementes / 10 ouro</button><button onclick="upgrade()" ${s.house===5?'disabled':''}>Melhorar casa / ${s.house*100}</button><button onclick="hire()" ${s.worker?'disabled':''}>${s.worker?'Pierre · Agricultor contratado':'Contratar Pierre (agricultor) · 40 ouro + '+dailyWage+' por noite'}</button><p>Árvore de cultivo</p><button onclick="skill('Cultivador','')" ${s.skills.includes('Cultivador')||!s.points?'disabled':''}>Cultivador ${s.skills.includes('Cultivador')?'✓':''}</button> → <button onclick="skill('Colheita fértil','Cultivador')" ${!s.skills.includes('Cultivador')||s.skills.includes('Colheita fértil')||!s.points?'disabled':''}>Colheita fértil (+11 ouro)</button><p>Versão 0.5.6 • ${s.worker ? 'Pierre · Agricultor · 07h–18h · diária de '+dailyWage+' ouro · ouro acumulado: '+s.farmhandGold : 'A diária do agricultor é paga ao dormir.'}</p>${closePanel}`}document.querySelectorAll('[data-d]').forEach(b=>{const release=e=>{if(touchHeld.delete(e.pointerId)) faceRemaining()};b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);const d=b.dataset.d.split(',').map(Number);movementInput(d,e.pointerId)});for(const event of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(event,release)});
 const spriteCache=new Map();
 const villagers={
  Pierre:['#76503a','#bd8963','hat','can',1.05,.98],Aldo:['#c1b8a0','#aa7956','cap','rod',1.08,1],
