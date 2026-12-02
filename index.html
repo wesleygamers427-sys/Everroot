@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Everroot • 0.5.8</title><style>*{box-sizing:border-box}body{margin:0;background:#182c29;color:#f5e5bc;font:16px monospace;text-align:center}canvas{width:min(100%,768px);image-rendering:pixelated;background:#71984e;display:block;margin:auto;touch-action:none}button,select{background:#354d40;color:#fff0ce;border:2px solid #b69a64;padding:10px;margin:3px;border-radius:5px;font:inherit;touch-action:manipulation}#hud{padding:8px}#log{min-height:40px;padding:8px}#panel{max-width:768px;margin:auto}h2{margin:8px}button:disabled{opacity:.45}body{background:radial-gradient(ellipse at top,#314c3d,#142622 75%);font-family:system-ui,sans-serif}h2{letter-spacing:.22em;color:#f0d59a;text-shadow:2px 3px #101e19}canvas{border:3px solid #b69a64;border-radius:8px;box-shadow:0 6px 24px #0007}#hud{background:#263e33;border:1px solid #8d8058;border-radius:8px;max-width:768px;margin:8px auto;font-size:13px}button,select{font-size:14px;background:linear-gradient(#50694b,#304637);box-shadow:0 2px #101f19}button:active{transform:translateY(2px)}#log{color:#e5d4a6;font-size:14px}#panel:not(:empty){background:#293e32;border:1px solid #b69a64;border-radius:10px;padding:12px;margin:10px auto} .controls{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}.pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(3,42px)}.pad button{margin:2px;padding:0;touch-action:none;user-select:none}.actions{display:flex;flex-direction:column;gap:3px} @media(min-width:800px){.controls{gap:40px}} body{background:radial-gradient(ellipse at top,#303b30,#111519 80%);color:#e6d5b6}button{background:linear-gradient(#654a36,#30251f);border-color:#9f8052;border-radius:2px}#hud{background:#1c2020;border:2px solid #8e754b;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}#hotbar{display:grid;grid-template-columns:repeat(10,1fr);max-width:640px;margin:8px auto 0;padding:3px;background:#201713;border:3px ridge #96734a;gap:2px}#hotbar button{min-width:0;aspect-ratio:1;margin:0;padding:2px;position:relative;background:linear-gradient(#493124,#251b18);border:2px solid #715337}#hotbar button.active{border:2px solid #f0cc78;background:#6e5031;box-shadow:inset 0 0 0 2px #251a12}#hotbar svg{width:75%;height:75%;display:block;margin:auto;image-rendering:pixelated}#hotbar small{position:absolute;left:3px;top:0;font-size:10px}#hotbar b{position:absolute;right:2px;bottom:1px;font-size:10px}#equipped{font-size:12px;color:#d8b577}.meter{display:inline-flex;align-items:center;gap:4px;font-size:11px}.track{width:86px;height:13px;background:#171319;border:2px ridge #a7a5a1;display:inline-block;text-align:left}.fill{height:100%;display:block;background:linear-gradient(#fa7b61,#a01527)}.energy{background:linear-gradient(#b4d86c,#416f33)}.orb{width:32px;height:32px;border:3px ridge #a7a5a1;border-radius:50%;display:grid;place-items:center;color:white;font-size:9px;text-shadow:1px 1px #000}#panel:not(:empty){background:#252321;border-color:#9b784c}canvas{border-color:#8b7149;border-radius:2px} @media(pointer:fine){.pad{display:none}} body{background:radial-gradient(ellipse at top,#2e3633,#15191e 55%,#101216);color:#e9dfc9}
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Everroot • 0.5.9</title><style>*{box-sizing:border-box}body{margin:0;background:#182c29;color:#f5e5bc;font:16px monospace;text-align:center}canvas{width:min(100%,768px);image-rendering:pixelated;background:#71984e;display:block;margin:auto;touch-action:none}button,select{background:#354d40;color:#fff0ce;border:2px solid #b69a64;padding:10px;margin:3px;border-radius:5px;font:inherit;touch-action:manipulation}#hud{padding:8px}#log{min-height:40px;padding:8px}#panel{max-width:768px;margin:auto}h2{margin:8px}button:disabled{opacity:.45}body{background:radial-gradient(ellipse at top,#314c3d,#142622 75%);font-family:system-ui,sans-serif}h2{letter-spacing:.22em;color:#f0d59a;text-shadow:2px 3px #101e19}canvas{border:3px solid #b69a64;border-radius:8px;box-shadow:0 6px 24px #0007}#hud{background:#263e33;border:1px solid #8d8058;border-radius:8px;max-width:768px;margin:8px auto;font-size:13px}button,select{font-size:14px;background:linear-gradient(#50694b,#304637);box-shadow:0 2px #101f19}button:active{transform:translateY(2px)}#log{color:#e5d4a6;font-size:14px}#panel:not(:empty){background:#293e32;border:1px solid #b69a64;border-radius:10px;padding:12px;margin:10px auto} .controls{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}.pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(3,42px)}.pad button{margin:2px;padding:0;touch-action:none;user-select:none}.actions{display:flex;flex-direction:column;gap:3px} @media(min-width:800px){.controls{gap:40px}} body{background:radial-gradient(ellipse at top,#303b30,#111519 80%);color:#e6d5b6}button{background:linear-gradient(#654a36,#30251f);border-color:#9f8052;border-radius:2px}#hud{background:#1c2020;border:2px solid #8e754b;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}#hotbar{display:grid;grid-template-columns:repeat(10,1fr);max-width:640px;margin:8px auto 0;padding:3px;background:#201713;border:3px ridge #96734a;gap:2px}#hotbar button{min-width:0;aspect-ratio:1;margin:0;padding:2px;position:relative;background:linear-gradient(#493124,#251b18);border:2px solid #715337}#hotbar button.active{border:2px solid #f0cc78;background:#6e5031;box-shadow:inset 0 0 0 2px #251a12}#hotbar svg{width:75%;height:75%;display:block;margin:auto;image-rendering:pixelated}#hotbar small{position:absolute;left:3px;top:0;font-size:10px}#hotbar b{position:absolute;right:2px;bottom:1px;font-size:10px}#equipped{font-size:12px;color:#d8b577}.meter{display:inline-flex;align-items:center;gap:4px;font-size:11px}.track{width:86px;height:13px;background:#171319;border:2px ridge #a7a5a1;display:inline-block;text-align:left}.fill{height:100%;display:block;background:linear-gradient(#fa7b61,#a01527)}.energy{background:linear-gradient(#b4d86c,#416f33)}.orb{width:32px;height:32px;border:3px ridge #a7a5a1;border-radius:50%;display:grid;place-items:center;color:white;font-size:9px;text-shadow:1px 1px #000}#panel:not(:empty){background:#252321;border-color:#9b784c}canvas{border-color:#8b7149;border-radius:2px} @media(pointer:fine){.pad{display:none}} body{background:radial-gradient(ellipse at top,#2e3633,#15191e 55%,#101216);color:#e9dfc9}
 h2{font-family:Georgia,serif;font-size:clamp(24px,4vw,36px);font-weight:normal;color:#e0c790;letter-spacing:.24em;text-shadow:0 2px #151216}
 .game-frame{position:relative;max-width:768px;margin:auto;isolation:isolate}
 .game-frame:before{content:"";position:absolute;z-index:1;pointer-events:none;inset:3px;opacity:.32;background:radial-gradient(ellipse 61% 10% at 20% 42%,#b5c4bd4d,transparent),radial-gradient(ellipse 65% 8% at 78% 68%,#bec6d03d,transparent);animation:mist 18s ease-in-out infinite alternate}
@@ -373,10 +373,10 @@ function riverAction(){
   msg('Beira-Rio · A praça fica a oeste, pelo caminho de terra.');
 }
 function drawRiverside(){
-  rect(0,0,480,288,'#41584b');
-  for(let i=0;i<440;i++)rect((i*67)%479,(i*43+Math.floor(i/17)*23)%286,2,2,'#617958');
+  rect(0,0,480,288,tintSeason('#41584b','terrain',.64));
+  for(let i=0;i<440;i++)rect((i*67)%479,(i*43+Math.floor(i/17)*23)%286,2,2,tintSeason('#617958','terrain',.58));
   rect(0,121,380,27,'#a08e70');rect(342,101,23,42,'#a08e70');
-  rect(185,0,77,288,'#78816a');rect(190,0,67,288,'#49757a');
+  rect(185,0,77,288,'#78816a');rect(190,0,67,288,tintSeason('#49757a','water',.56));
   for(let i=0;i<58;i++)rect(192+(i*19+Math.floor(step/8))%54,i*47%286,8,1,i%2?'#739c99':'#58868a');
   rect(182,112,82,44,'#534539');for(let x=184;x<263;x+=8)rect(x,114,6,39,'#ab8660');
   for(const y of [111,153]){rect(180,y,86,3,'#73553f');for(const x of [181,222,262])rect(x,y-4,4,8,'#5c4435');}
@@ -686,7 +686,7 @@ function wallHit(a,x,y){
   return boundaries(a).some(b=>l<b.x+b.w&&l+12>b.x&&t<b.y+b.h&&t+6>b.y);
 }
 function cliffFace(x,y,w,h,stone=true){
-  const face=stone?'#55575e':'#624b43', cap=stone?'#777981':'#697950';
+  const face=stone?'#55575e':'#624b43', cap=stone?'#777981':tintSeason('#697950','trim',.72);
   rect(x,y,w,h,face);
   rect(x,y,w,Math.min(9,h),cap);
   rect(x,y+h-2,w,2,stone?'#3a3d45':'#463a35');
@@ -725,10 +725,11 @@ function drawElderTree(){
   shapeWorld('#aa7650',[[433,312],[474,281],[474,176],[483,182],[480,286],[452,313]]);
   g.save();
   if(py<280&&py>60&&Math.abs(px-480)<144)g.globalAlpha=.46;
-  shapeWorld('#203d37',[[317,174],[326,127],[351,99],[367,67],[424,37],[478,31],[530,40],[575,63],[606,104],[637,134],[647,175],[626,208],[591,221],[559,243],[521,228],[482,255],[443,232],[390,243],[360,215],[327,207]]);
-  shapeWorld('#325e4a',[[333,171],[351,126],[386,113],[393,80],[449,55],[493,58],[535,70],[554,100],[598,115],[627,157],[616,194],[572,203],[552,224],[517,204],[471,235],[442,209],[397,224],[364,193]]);
-  shapeWorld('#50835b',[[354,165],[375,139],[410,130],[435,100],[482,89],[526,107],[539,135],[576,145],[605,172],[587,185],[546,185],[517,167],[477,201],[450,171],[409,190],[372,184]]);
-  shapeWorld('#749a63',[[392,135],[433,113],[477,100],[503,111],[484,126],[440,128],[413,158],[381,160]]);
+  const elderLeaves=[['#203d37','#325e4a','#50835b','#749a63'],['#244239','#356546','#527f49','#819b54'],['#4c3b32','#79533d','#a07245','#c79c60'],['#314643','#4b6866','#779b99','#bfd2c6']][seasonIndex()];
+  shapeWorld(elderLeaves[0],[[317,174],[326,127],[351,99],[367,67],[424,37],[478,31],[530,40],[575,63],[606,104],[637,134],[647,175],[626,208],[591,221],[559,243],[521,228],[482,255],[443,232],[390,243],[360,215],[327,207]]);
+  shapeWorld(elderLeaves[1],[[333,171],[351,126],[386,113],[393,80],[449,55],[493,58],[535,70],[554,100],[598,115],[627,157],[616,194],[572,203],[552,224],[517,204],[471,235],[442,209],[397,224],[364,193]]);
+  shapeWorld(elderLeaves[2],[[354,165],[375,139],[410,130],[435,100],[482,89],[526,107],[539,135],[576,145],[605,172],[587,185],[546,185],[517,167],[477,201],[450,171],[409,190],[372,184]]);
+  shapeWorld(elderLeaves[3],[[392,135],[433,113],[477,100],[503,111],[484,126],[440,128],[413,158],[381,160]]);
   for(let i=0;i<24;i++){
     const x=380+i*37%201,y=118+i*19%55;
     rect(x,y,3,2,i%3?'#89a66d':'#c1b87e');
@@ -789,7 +790,7 @@ const facadeStyles={
 function facadeWindow(x,y,w,h){
   rect(x-2,y-2,w+4,h+5,'#594539');
   rect(x,y,w,h,'#e6c583');
-  rect(x+1,y+1,w-2,h-2,'#83a4a0');
+  rect(x+1,y+1,w-2,h-2,seasonPalette().window);
   rect(x+2,y+2,Math.floor(w/2),3,'#bdd1ba');
   rect(x+Math.floor(w/2),y,2,h,'#dfc8a2');
   rect(x,y+Math.floor(h/2),w,2,'#dfc8a2');
@@ -858,7 +859,7 @@ function drawBuilding(b){
 }
 
 function drawCoast(){
-  for(let x=0;x<768;x+=4){const y=shore(x);rect(x,y,4,512-y,'#4b777f');rect(x,y,4,3,'#bbcab7');rect(x,y+3,4,5,'#79a29d');}
+  for(let x=0;x<768;x+=4){const y=shore(x);rect(x,y,4,512-y,tintSeason('#4b777f','water',.60));rect(x,y,4,3,'#bbcab7');rect(x,y+3,4,5,tintSeason('#79a29d','water',.38));}
   for(let i=0;i<130;i++){const x=(i*79+Math.floor(step/12))%754,y=274+i*47%236;rect(x,y,7+i%10,1,'#82a7a6');}
   rect(218,135,211,19,'#bdac87');rect(402,135,31,76,'#bdac87');
   for(const [x,y,w,h] of pierParts){rect(x+3,y+6,w,h,'#3d5151');rect(x,y,w,h,'#8e7455');
@@ -1151,7 +1152,8 @@ function paintEnemy(enemy){
 }
 function drawDistrict(a){
   const [baseGround,path]=theme[a];
-  const ground=a==='mine'?['#49454b','#4e4640','#434b53','#514451','#3e4754'][Math.floor((mineLevel()-1)/20)]:baseGround;
+  const ground=a==='mine'?['#49454b','#4e4640','#434b53','#514451','#3e4754'][Math.floor((mineLevel()-1)/20)]:
+    interiors.includes(a)?baseGround:tintSeason(baseGround,'terrain',a==='beach'?.21:a==='cursed'?.25:.58);
   const [cols,rows]=dimensions(a),cam=camera();g.save();g.translate(-cam.x,-cam.y);rect(0,0,cols*32,rows*32,ground);
   for(let i=0;i<420;i++)rect(i*79%(cols*32-5),(i*61+Math.floor(i/13)*11)%(rows*32-3),3,1,'#ffffff13');
   for(const q of roads[a]||[]){
@@ -1254,11 +1256,11 @@ function villageAction(){
 
 function drawVillage(){
   const cam=camera();g.save();g.translate(-cam.x,-cam.y);
-  rect(0,0,896,480,'#415744');
+  rect(0,0,896,480,tintSeason('#415744','terrain',.62));
   rect(448,128,448,26,'#8c806d');rect(288,135,32,345,'#8c806d');
   rect(542,110,31,47,'#8c806d');rect(661,112,32,50,'#8c806d');rect(784,135,29,205,'#8c806d');
   rect(150,299,169,24,'#8c806d');
-  for(let i=0;i<540;i++)rect((i*83)%895,(i*67+Math.floor(i/13)*17)%479,2,2,i%3?'#5b7052':'#455c49');
+  for(let i=0;i<540;i++)rect((i*83)%895,(i*67+Math.floor(i/13)*17)%479,2,2,tintSeason(i%3?'#5b7052':'#455c49','terrain',.52));
   rect(222,0,36,144,'#8c806d');rect(288,135,32,153,'#8c806d');rect(0,128,480,20,'#8c806d');rect(98,121,382,26,'#8c806d');
   rect(98,112,25,24,'#8c806d');rect(206,131,94,60,'#928772');
   for(let y=134;y<189;y+=9)for(let x=208+(y%2)*5;x<294;x+=13)rect(x,y,10,6,'#aba18a');
@@ -1308,6 +1310,42 @@ function drawFarmCell(x,y){
     rect(X+6,Y+9,2,3,'#f4bc57');
   }
 }
+const seasonalPalettes=[
+  {terrain:'#709952',water:'#5b8995',trim:'#88a65f',detail:'#dfb7c2',window:'#8ebaa0',wash:'#a5b980'},
+  {terrain:'#56793e',water:'#499896',trim:'#77954b',detail:'#f1d081',window:'#a0c8c7',wash:'#e2a96e'},
+  {terrain:'#946f49',water:'#5b7f90',trim:'#a7794a',detail:'#d8934e',window:'#d4a16d',wash:'#e2a477'},
+  {terrain:'#b8cbd0',water:'#608da6',trim:'#bfccd0',detail:'#edf8fa',window:'#b5cfe0',wash:'#94b4d3'}
+];
+function seasonIndex(){return Math.floor((s.day-1)/seasonDays)%4}
+function seasonPalette(){return seasonalPalettes[seasonIndex()]}
+const seasonalColors=new Map();
+function tintSeason(base,field,amount){
+  const tint=seasonPalette()[field];
+  const key=base+':'+tint+':'+amount;
+  if(!seasonalColors.has(key)){
+    const channels=[1,3,5].map(i=>{
+      const original=parseInt(base.slice(i,i+2),16);
+      return Math.round(original+(parseInt(tint.slice(i,i+2),16)-original)*amount);
+    });
+    seasonalColors.set(key,'rgb('+channels.join(',')+')');
+  }
+  return seasonalColors.get(key);
+}
+function drawSeasonParticles(){
+  const season=seasonIndex();
+  if(season===1)return;
+  const motion=season===3?1:2;
+  const count=season===3?42:17;
+  const drift=Math.floor(step/motion);
+  g.save();g.globalAlpha=season===3?.75:.58;
+  for(let i=0;i<count;i++){
+    const x=(i*79+Math.floor(drift/2)+i%7*drift)%480;
+    const y=(i*53+drift*(1+i%2))%288;
+    rect(x,y,season===3?2:3,1,seasonPalette().detail);
+    if(i%3===0)rect(x+1,y-1,1,3,seasonPalette().detail);
+  }
+  g.restore();
+}
 const lightByHour=[
   [360,[255,210,156],.12],
   [540,[255,238,198],.025],
@@ -1330,7 +1368,14 @@ function dayLight(){
 }
 function draw(){
   drawScene();paintWalls();
-  if(interiors.includes(localArea())||localArea()==='cabin')return;
+  const area=localArea();
+  if(stoneRooms.has(area))return;
+  if(interiors.includes(area)||area==='cabin'){
+    g.save();g.globalAlpha=.105;
+    rect(0,0,480,288,seasonPalette().wash);
+    g.restore();return;
+  }
+  drawSeasonParticles();
   const light=dayLight();
   g.save();g.globalAlpha=light.strength;
   rect(0,0,480,288,light.color);
@@ -1342,7 +1387,7 @@ function drawScene(){
   if(theme[localArea()])return drawDistrict(localArea());if(s.area==='riverside')return drawRiverside();if(s.area==='village')return drawVillage();if(s.area==='cabin'){drawRoom();if(step%8===1||!$('hud').innerHTML)hud(Math.floor((s.day-1)/seasonDays)%4);return}let season=Math.floor((s.day-1)/seasonDays)%4;let grass=['#526c42','#637744','#89764c','#9baead'][season];const cam=camera();g.save();g.translate(-cam.x,-cam.y);for(let y=Math.floor(cam.y/32);y<Math.ceil((cam.y+288)/32);y++)for(let x=Math.floor(cam.x/32);x<Math.ceil((cam.x+480)/32);x++){let X=x*32,Y=y*32;if(artAtlas.naturalWidth)g.drawImage(artAtlas,32*((x*11+y*7+(x*y)%5)%8),80+season*32,32,32,X,Y,32,32);else rect(X,Y,32,32,grass);if((y===2&&x<27)||(x===farmExitX&&y>=2)||(x===11&&y<=2)||(y===8&&x>=25)||(x===25&&y>=3&&y<=8)){rect(X,Y,32,32,'#8d8066');for(let j=0;j<9;j++){
     let a=(x*13+y*17+j*11)%29,b=(y*9+j*7)%30;rect(X+a,Y+b,3+j%2,2,'#776d5b');rect(X+a,Y+b,2,1,'#afa084');}}for(let sy=0;sy<2;sy++)for(let sx=0;sx<2;sx++)drawFarmCell(x*2+sx,y*2+sy);
 }
-for(let y=3;y<=6;y++)for(let x=12;x<=14;x++){if(lakeTile(x,y)){rect(x*32,y*32,32,32,'#3b646f');rect(x*32+2,y*32+5,28,2,'#648e92');rect(x*32+9+(step%3),y*32+20,13,2,'#a1cfbf')}}
+for(let y=3;y<=6;y++)for(let x=12;x<=14;x++){if(lakeTile(x,y)){rect(x*32,y*32,32,32,tintSeason('#3b646f','water',.58));rect(x*32+2,y*32+5,28,2,'#648e92');rect(x*32+9+(step%3),y*32+20,13,2,'#a1cfbf')}}
 const X=visual.x*32, Y=visual.y*32, bob=walking?Math.sin(walkPhase)*2:0;
 
 paintWalls(true);drawRuin(false);drawRuin(true);
@@ -1457,7 +1502,7 @@ function drawRoom(){
     rect(left,y,right-left,1,'#674837');
     for(let x=left+18+((y-top)/12%2)*23;x<right;x+=49)rect(x,y,1,Math.min(12,bottom-y),'#79553c');
   }
-  rect(226,top-22,28,17,'#3e302b');rect(229,top-20,22,12,'#718e99');
+  rect(226,top-22,28,17,'#3e302b');rect(229,top-20,22,12,seasonPalette().window);
   rect(239,top-20,2,12,'#513f34');rect(229,top-15,22,2,'#513f34');
   rect(222,bottom-12,36,12,'#513c39');rect(225,bottom-10,30,7,'#b48960');rect(224,bottom,32,5,'#d9aa70');
   function bed(){const [x,y]=r.bed;rect(x,y,32,50,'#49332b');rect(x+3,y+4,26,40,'#d4c7a8');
@@ -1585,7 +1630,7 @@ function finishDay(rested,nextClock){
   draw();hud(Math.floor((s.day-1)/seasonDays)%4);save(false);menu(false);
   msg(worked?'Novo dia. Pierre recebeu '+dailyWage+' de ouro.':scheduled?'Ouro insuficiente para a diária. O agricultor pausou o serviço nesta noite.':'Um novo dia começa.');
 
-}function save(notice=true){if(!inWorld)return;s.selected=selected;s.direction=dir;try{localStorage.setItem(slotKey(slot),JSON.stringify(s));if(notice)msg('Progresso salvo neste navegador.')}catch(e){msg('Não foi possível salvar neste navegador.')}}function buy(){if(s.gold>=10){s.gold-=10;s.seeds+=5;renderBar();save(false);draw();menu(false)}else msg('Ouro insuficiente.')}function upgrade(){let cost=s.house*100;if(s.house<5&&s.gold>=cost){s.gold-=cost;s.house++;restoreFooting();save(false);draw();menu(false)}else msg('Melhoria indisponível.')}function hire(){if(!s.worker&&s.gold>=40){s.gold-=40;s.hireDay=s.day;s.hireMinute=s.clock;s.firstWorkDay=s.day+(s.clock>=shiftEnd?1:0);s.farmhandGold+=40;s.worker=true;save(false);hud(Math.floor((s.day-1)/seasonDays)%4);draw();menu(false);msg('Pierre contratado! Turno na fazenda das 07h às 18h.')}else msg('Contratação indisponível.')}function skill(n,req){if(s.points>0&&!s.skills.includes(n)&&(!req||s.skills.includes(req))){s.points--;s.skills.push(n);save(false);menu(false);draw()}}function menu(toggle=true){let p=$('panel');if(toggle&&p.innerHTML.includes('Árvore de cultivo')){p.innerHTML='';return}if(!toggle && !p.innerHTML.includes('Árvore de cultivo')){if(p.innerHTML.includes('<h3>Inventário</h3>')) inventory();return}p.innerHTML=`<h3>${['','Cabana','Casa rural','Mansão','Fortaleza','Castelo'][s.house]} • ${s.points} ponto(s)</h3><button onclick="buy()">5 sementes / 10 ouro</button><button onclick="upgrade()" ${s.house===5?'disabled':''}>Melhorar casa / ${s.house*100}</button><button onclick="hire()" ${s.worker?'disabled':''}>${s.worker?'Pierre · Agricultor contratado':'Contratar Pierre (agricultor) · 40 ouro + '+dailyWage+' por noite'}</button><p>Árvore de cultivo</p><button onclick="skill('Cultivador','')" ${s.skills.includes('Cultivador')||!s.points?'disabled':''}>Cultivador ${s.skills.includes('Cultivador')?'✓':''}</button> → <button onclick="skill('Colheita fértil','Cultivador')" ${!s.skills.includes('Cultivador')||s.skills.includes('Colheita fértil')||!s.points?'disabled':''}>Colheita fértil (+11 ouro)</button><p>Versão 0.5.8 • ${s.worker ? 'Pierre · Agricultor · 07h–18h · diária de '+dailyWage+' ouro · ouro acumulado: '+s.farmhandGold : 'A diária do agricultor é paga ao dormir.'}</p>${closePanel}`}document.querySelectorAll('[data-d]').forEach(b=>{const release=e=>{if(touchHeld.delete(e.pointerId)) faceRemaining()};b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);const d=b.dataset.d.split(',').map(Number);movementInput(d,e.pointerId)});for(const event of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(event,release)});
+}function save(notice=true){if(!inWorld)return;s.selected=selected;s.direction=dir;try{localStorage.setItem(slotKey(slot),JSON.stringify(s));if(notice)msg('Progresso salvo neste navegador.')}catch(e){msg('Não foi possível salvar neste navegador.')}}function buy(){if(s.gold>=10){s.gold-=10;s.seeds+=5;renderBar();save(false);draw();menu(false)}else msg('Ouro insuficiente.')}function upgrade(){let cost=s.house*100;if(s.house<5&&s.gold>=cost){s.gold-=cost;s.house++;restoreFooting();save(false);draw();menu(false)}else msg('Melhoria indisponível.')}function hire(){if(!s.worker&&s.gold>=40){s.gold-=40;s.hireDay=s.day;s.hireMinute=s.clock;s.firstWorkDay=s.day+(s.clock>=shiftEnd?1:0);s.farmhandGold+=40;s.worker=true;save(false);hud(Math.floor((s.day-1)/seasonDays)%4);draw();menu(false);msg('Pierre contratado! Turno na fazenda das 07h às 18h.')}else msg('Contratação indisponível.')}function skill(n,req){if(s.points>0&&!s.skills.includes(n)&&(!req||s.skills.includes(req))){s.points--;s.skills.push(n);save(false);menu(false);draw()}}function menu(toggle=true){let p=$('panel');if(toggle&&p.innerHTML.includes('Árvore de cultivo')){p.innerHTML='';return}if(!toggle && !p.innerHTML.includes('Árvore de cultivo')){if(p.innerHTML.includes('<h3>Inventário</h3>')) inventory();return}p.innerHTML=`<h3>${['','Cabana','Casa rural','Mansão','Fortaleza','Castelo'][s.house]} • ${s.points} ponto(s)</h3><button onclick="buy()">5 sementes / 10 ouro</button><button onclick="upgrade()" ${s.house===5?'disabled':''}>Melhorar casa / ${s.house*100}</button><button onclick="hire()" ${s.worker?'disabled':''}>${s.worker?'Pierre · Agricultor contratado':'Contratar Pierre (agricultor) · 40 ouro + '+dailyWage+' por noite'}</button><p>Árvore de cultivo</p><button onclick="skill('Cultivador','')" ${s.skills.includes('Cultivador')||!s.points?'disabled':''}>Cultivador ${s.skills.includes('Cultivador')?'✓':''}</button> → <button onclick="skill('Colheita fértil','Cultivador')" ${!s.skills.includes('Cultivador')||s.skills.includes('Colheita fértil')||!s.points?'disabled':''}>Colheita fértil (+11 ouro)</button><p>Versão 0.5.9 • ${s.worker ? 'Pierre · Agricultor · 07h–18h · diária de '+dailyWage+' ouro · ouro acumulado: '+s.farmhandGold : 'A diária do agricultor é paga ao dormir.'}</p>${closePanel}`}document.querySelectorAll('[data-d]').forEach(b=>{const release=e=>{if(touchHeld.delete(e.pointerId)) faceRemaining()};b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);const d=b.dataset.d.split(',').map(Number);movementInput(d,e.pointerId)});for(const event of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(event,release)});
 const spriteCache=new Map();
 const villagers={
  Marco:['#49332e','#bc805b','beard','apron',1.37,1.02],
